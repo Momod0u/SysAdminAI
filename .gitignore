@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.exemple
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Outils
+.gradio/
+.chroma/
+.pytest_cache/
+
+# Données locales
+audit/
+*.log
+!data/sample_logs.txt
