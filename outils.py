@@ -1,16 +1,13 @@
 """
-Les OUTILS de l'agent : ce qu'il sait faire en plus de parler.
-Pour ajouter un outil :
-  1. écrivez une fonction Python (avec des paramètres simples : texte, nombre) ;
-  2. décrivez-la dans DESCRIPTIONS (le modèle lit cette description pour savoir quand l'utiliser) ;
-  3. ajoutez-la dans FONCTIONS.
-Idées : chercher dans vos cours, lire un fichier Excel, envoyer un SMS, consulter une API météo,
-vérifier un mot de passe, analyser un journal réseau, calculer un budget...
+Les OUTILS de l'agent (LECTURE SEULE : aucune réparation ici).
+Pour ajouter un outil : la fonction, sa description dans DESCRIPTIONS, son nom dans FONCTIONS.
 """
 from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
+
+from incidents import lister_incidents
 
 
 def heure_dakar():
@@ -30,7 +27,7 @@ def wikipedia(sujet):
 
 
 def chercher_dans_documents(mots):
-    """Cherche des mots dans les fichiers .txt et .md du dossier documents/ (vos cours, règlements, FAQ...)."""
+    """Cherche des mots dans les fichiers .txt et .md du dossier documents/."""
     mots_cles = [m.lower() for m in mots.split() if len(m) > 2]
     trouves = []
     for f in Path(__file__).parent.joinpath("documents").glob("*.*"):
@@ -44,15 +41,19 @@ def chercher_dans_documents(mots):
     return "\n---\n".join(f"[{nom}] {texte}" for _, nom, texte in trouves[:3]) or "Rien trouvé dans les documents."
 
 
-# Ce que le modèle « voit » de chaque outil (nom, rôle, paramètres)
+# Ce que le modèle « voit » de chaque outil
 DESCRIPTIONS = [
+    {"type": "function", "function": {"name": "lister_incidents",
+                                      "description": "Liste les incidents du serveur (attaques SSH, Nginx arrêté), leur gravité et l'action proposée.",
+                                      "parameters": {"type": "object", "properties": {}}}},
     {"type": "function", "function": {"name": "heure_dakar", "description": "Donne la date et l'heure actuelles à Dakar.",
                                       "parameters": {"type": "object", "properties": {}}}},
     {"type": "function", "function": {"name": "wikipedia", "description": "Résumé Wikipédia (français) d'un sujet, d'une personne ou d'un lieu.",
                                       "parameters": {"type": "object", "properties": {"sujet": {"type": "string", "description": "Le sujet, ex. : Dakar"}},
                                                      "required": ["sujet"]}}},
-    {"type": "function", "function": {"name": "chercher_dans_documents", "description": "Cherche dans les documents de l'école (règlement, FAQ, cours).",
+    {"type": "function", "function": {"name": "chercher_dans_documents", "description": "Cherche dans les documents (règlement, FAQ, procédures).",
                                       "parameters": {"type": "object", "properties": {"mots": {"type": "string", "description": "Les mots à chercher"}},
                                                      "required": ["mots"]}}},
 ]
-FONCTIONS = {"heure_dakar": heure_dakar, "wikipedia": wikipedia, "chercher_dans_documents": chercher_dans_documents}
+FONCTIONS = {"lister_incidents": lister_incidents, "heure_dakar": heure_dakar,
+             "wikipedia": wikipedia, "chercher_dans_documents": chercher_dans_documents}
