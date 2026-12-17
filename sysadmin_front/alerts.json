@@ -1,0 +1,42 @@
+[
+  {
+    "id": 3,
+    "title": "CPU anormalement élevé",
+    "priority": "P3",
+    "server": "Serveur App-01",
+    "minutes": 7,
+    "description": "Utilisation CPU à 95 %",
+    "details": "Une charge inhabituelle a été détectée.",
+    "action": "Vérifier les processus en cours."
+  },
+  {
+    "id": 4,
+    "title": "Service SSH indisponible",
+    "priority": "P1",
+    "server": "Serveur Firewall",
+    "minutes": 10,
+    "description": "Le service SSH ne répond plus",
+    "details": "Les contrôles de disponibilité échouent.",
+    "action": "Vérifier le service SSH et son état réseau."
+  },
+  {
+    "id": 5,
+    "title": "Certificat TLS bientôt expiré",
+    "priority": "P4",
+    "server": "Serveur Web",
+    "minutes": 25,
+    "description": "Le certificat expire dans 20 jours",
+    "details": "Le renouvellement n'a pas encore été effectué.",
+    "action": "Planifier le renouvellement du certificat."
+  },
+  {
+    "id": 6,
+    "title": "Mises à jour disponibles",
+    "priority": "P5",
+    "server": "Serveur App-01",
+    "minutes": 40,
+    "description": "Des paquets peuvent être mis à jour",
+    "details": "Information de maintenance, sans impact immédiat.",
+    "action": "Prévoir la mise à jour pendant la prochaine maintenance."
+  }
+]
