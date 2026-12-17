@@ -19,3 +19,4 @@ __pycache__/
 audit/
 *.log
 !data/sample_logs.txt
+historique.db

@@ -6,6 +6,7 @@ Test :
 import sys
 from pathlib import Path
 
+from historique import enregistrer
 from modules.operateur import ACTIONS_AUTORISEES, _ip_bloquable
 
 
@@ -57,4 +58,5 @@ if __name__ == "__main__":
         print(f"\n{r['id']}  {r['gravite']}  proposition : {r['commande_proposee']}")
         choix = input("Valider ? (o/n) : ").strip().lower()
         r = executer(r, "valider" if choix == "o" else "refuser")
+        enregistrer(r)
         print(f"  {r['statut']} : {r['message']}")
