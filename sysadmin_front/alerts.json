@@ -1,3 +1,4 @@
+
 [
   {
     "id": 3,
@@ -10,33 +11,35 @@
     "action": "Vérifier les processus en cours."
   },
   {
-    "id": 4,
-    "title": "Service SSH indisponible",
-    "priority": "P1",
-    "server": "Serveur Firewall",
-    "minutes": 10,
-    "description": "Le service SSH ne répond plus",
-    "details": "Les contrôles de disponibilité échouent.",
-    "action": "Vérifier le service SSH et son état réseau."
-  },
-  {
-    "id": 5,
-    "title": "Certificat TLS bientôt expiré",
-    "priority": "P4",
-    "server": "Serveur Web",
-    "minutes": 25,
-    "description": "Le certificat expire dans 20 jours",
-    "details": "Le renouvellement n'a pas encore été effectué.",
-    "action": "Planifier le renouvellement du certificat."
-  },
-  {
     "id": 6,
     "title": "Mises à jour disponibles",
     "priority": "P5",
     "server": "Serveur App-01",
     "minutes": 40,
-    "description": "Des paquets peuvent être mis à jour",
-    "details": "Information de maintenance, sans impact immédiat.",
-    "action": "Prévoir la mise à jour pendant la prochaine maintenance."
+    "description": "Des paquets peuvent être mis à jour.",
+    "details": "Information de maintenance.",
+    "action": "Prévoir une mise à jour."
+  },
+  {
+    "id": 7,
+    "title": "Service Web Nginx arrêté",
+    "priority": "P1",
+    "server": "srv-sysadmin",
+    "minutes": 1,
+    "description": "Le portail Web est inaccessible.",
+    "details": "Le service Nginx ne répond plus.",
+    "action": "Redémarrer Nginx après validation.",
+    "command": "sudo systemctl restart nginx"
+  },
+  {
+    "id": 8,
+    "title": "Attaque brute-force SSH",
+    "priority": "P3",
+    "server": "srv-sysadmin",
+    "minutes": 2,
+    "description": "Tentatives répétées de connexion SSH.",
+    "details": "Une adresse IP suspecte doit être identifiée dans les logs.",
+    "action": "Vérifier l'IP puis bloquer après validation.",
+    "command": "sudo ufw insert 1 deny from <IP>"
   }
 ]
