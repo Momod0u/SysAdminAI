@@ -1,0 +1,10 @@
+# Force le thème clair, même si le navigateur est en mode sombre
+[theme]
+base = "light"
+primaryColor = "#35b8ec"
+backgroundColor = "#f2faff"
+secondaryBackgroundColor = "#e6f5ff"
+textColor = "#0a3149"
+
+[browser]
+gatherUsageStats = false
