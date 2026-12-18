@@ -1,0 +1,346 @@
+2026-12-15T01:52:11+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4624 AuditSuccess TargetUserName=m.leroy LogonType=10 IpAddress=10.0.0.30 IpPort=51200 Status=- SubStatus=- WorkstationName=-
+2026-12-15T02:00:00+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4624 AuditSuccess TargetUserName=SYSTEM LogonType=5 IpAddress=- IpPort=- Status=- SubStatus=- WorkstationName=-
+Dec 15 02:00:12 srv-linux01 sshd[18102]: Accepted publickey for deploy from 10.0.0.12 port 50311 ssh2: ED25519 SHA256:Zr3k9QxV1sH7mPq2LwT8uYdN4aCbE6fGhJ0iKoRtUvA
+Dec 15 02:00:12 srv-linux01 sshd[18102]: pam_unix(sshd:session): session opened for user deploy(uid=1002) by (uid=0)
+2026-12-15T02:05:03+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4634 AuditSuccess TargetUserName=m.leroy LogonType=10 IpAddress=10.0.0.30 IpPort=51200 Status=- SubStatus=- WorkstationName=-
+Dec 15 02:09:40 srv-linux01 sshd[18102]: pam_unix(sshd:session): session closed for user deploy
+Dec 15 02:11:44 srv-linux01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.15 DST=10.0.0.22 LEN=44 TOS=0x00 TTL=50 PROTO=TCP SPT=51856 DPT=23 WINDOW=1024 SYN
+Dec 15 02:13:50 srv-linux01 CRON[18390]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 02:13:51 srv-linux01 CRON[18390]: pam_unix(cron:session): session closed for user root
+Dec 15 02:14:05 srv-linux01 sshd[18422]: Invalid user test from 198.51.100.23 port 59166
+Dec 15 02:14:05 srv-linux01 sshd[18422]: Failed password for invalid user test from 198.51.100.23 port 59166 ssh2
+Dec 15 02:14:07 srv-linux01 sshd[18424]: Invalid user ubuntu from 198.51.100.23 port 33505
+Dec 15 02:14:07 srv-linux01 sshd[18424]: Failed password for invalid user ubuntu from 198.51.100.23 port 33505 ssh2
+Dec 15 02:14:10 srv-linux01 sshd[18426]: Invalid user user from 198.51.100.23 port 52642
+Dec 15 02:14:10 srv-linux01 sshd[18426]: Failed password for invalid user user from 198.51.100.23 port 52642 ssh2
+Dec 15 02:14:13 srv-linux01 sshd[18428]: Failed password for root from 198.51.100.23 port 58489 ssh2
+Dec 15 02:14:16 srv-linux01 sshd[18431]: Invalid user ftpuser from 198.51.100.23 port 59926
+Dec 15 02:14:16 srv-linux01 sshd[18431]: Failed password for invalid user ftpuser from 198.51.100.23 port 59926 ssh2
+Dec 15 02:14:20 srv-linux01 sshd[18434]: Invalid user user from 198.51.100.23 port 64850
+Dec 15 02:14:20 srv-linux01 sshd[18434]: Failed password for invalid user user from 198.51.100.23 port 64850 ssh2
+Dec 15 02:14:24 srv-linux01 sshd[18436]: Invalid user test from 198.51.100.23 port 57496
+Dec 15 02:14:24 srv-linux01 sshd[18436]: Failed password for invalid user test from 198.51.100.23 port 57496 ssh2
+Dec 15 02:14:28 srv-linux01 sshd[18439]: Invalid user user from 198.51.100.23 port 35776
+Dec 15 02:14:28 srv-linux01 sshd[18439]: Failed password for invalid user user from 198.51.100.23 port 35776 ssh2
+Dec 15 02:14:31 srv-linux01 sshd[18442]: Failed password for root from 198.51.100.23 port 50443 ssh2
+Dec 15 02:14:34 srv-linux01 sshd[18444]: Failed password for root from 198.51.100.23 port 51460 ssh2
+Dec 15 02:14:36 srv-linux01 sshd[18445]: Failed password for root from 198.51.100.23 port 54445 ssh2
+Dec 15 02:14:40 srv-linux01 sshd[18448]: Failed password for root from 198.51.100.23 port 42624 ssh2
+Dec 15 02:14:42 srv-linux01 sshd[18451]: Failed password for root from 198.51.100.23 port 40236 ssh2
+Dec 15 02:14:45 srv-linux01 sshd[18453]: Invalid user oracle from 198.51.100.23 port 33887
+Dec 15 02:14:45 srv-linux01 sshd[18453]: Failed password for invalid user oracle from 198.51.100.23 port 33887 ssh2
+Dec 15 02:14:48 srv-linux01 sshd[18455]: Invalid user user from 198.51.100.23 port 59216
+Dec 15 02:14:48 srv-linux01 sshd[18455]: Failed password for invalid user user from 198.51.100.23 port 59216 ssh2
+Dec 15 02:14:48 srv-linux01 sshd[18455]: error: maximum authentication attempts exceeded for invalid user user from 198.51.100.23 port 59216 ssh2 [preauth]
+Dec 15 02:14:48 srv-linux01 sshd[18455]: Disconnecting authenticating user user 198.51.100.23 port 59216: Too many authentication failures [preauth]
+Dec 15 02:14:50 srv-linux01 sshd[18456]: Invalid user git from 198.51.100.23 port 46389
+Dec 15 02:14:50 srv-linux01 sshd[18456]: Failed password for invalid user git from 198.51.100.23 port 46389 ssh2
+Dec 15 02:14:53 srv-linux01 sshd[18458]: Failed password for root from 198.51.100.23 port 58008 ssh2
+Dec 15 02:14:56 srv-linux01 sshd[18459]: Invalid user ubuntu from 198.51.100.23 port 33531
+Dec 15 02:14:56 srv-linux01 sshd[18459]: Failed password for invalid user ubuntu from 198.51.100.23 port 33531 ssh2
+Dec 15 02:14:59 srv-linux01 sshd[18461]: Invalid user guest from 198.51.100.23 port 59386
+Dec 15 02:14:59 srv-linux01 sshd[18461]: Failed password for invalid user guest from 198.51.100.23 port 59386 ssh2
+Dec 15 02:15:03 srv-linux01 sshd[18462]: Failed password for root from 198.51.100.23 port 37861 ssh2
+Dec 15 02:15:06 srv-linux01 sshd[18464]: Invalid user support from 198.51.100.23 port 49381
+Dec 15 02:15:06 srv-linux01 sshd[18464]: Failed password for invalid user support from 198.51.100.23 port 49381 ssh2
+Dec 15 02:15:09 srv-linux01 sshd[18467]: Failed password for postgres from 198.51.100.23 port 35686 ssh2
+Dec 15 02:15:13 srv-linux01 sshd[18468]: Invalid user ubuntu from 198.51.100.23 port 62837
+Dec 15 02:15:13 srv-linux01 sshd[18468]: Failed password for invalid user ubuntu from 198.51.100.23 port 62837 ssh2
+Dec 15 02:15:17 srv-linux01 sshd[18471]: Invalid user support from 198.51.100.23 port 41885
+Dec 15 02:15:17 srv-linux01 sshd[18471]: Failed password for invalid user support from 198.51.100.23 port 41885 ssh2
+Dec 15 02:15:21 srv-linux01 sshd[18472]: Invalid user pi from 198.51.100.23 port 55588
+Dec 15 02:15:21 srv-linux01 sshd[18472]: Failed password for invalid user pi from 198.51.100.23 port 55588 ssh2
+Dec 15 02:15:24 srv-linux01 sshd[18473]: Invalid user test from 198.51.100.23 port 54523
+Dec 15 02:15:24 srv-linux01 sshd[18473]: Failed password for invalid user test from 198.51.100.23 port 54523 ssh2
+Dec 15 02:15:27 srv-linux01 sshd[18476]: Invalid user ftpuser from 198.51.100.23 port 61986
+Dec 15 02:15:27 srv-linux01 sshd[18476]: Failed password for invalid user ftpuser from 198.51.100.23 port 61986 ssh2
+Dec 15 02:15:30 srv-linux01 sshd[18477]: Invalid user oracle from 198.51.100.23 port 44314
+Dec 15 02:15:30 srv-linux01 sshd[18477]: Failed password for invalid user oracle from 198.51.100.23 port 44314 ssh2
+Dec 15 02:15:33 srv-linux01 sshd[18478]: Failed password for root from 198.51.100.23 port 63775 ssh2
+Dec 15 02:15:37 srv-linux01 sshd[18479]: Invalid user support from 198.51.100.23 port 58760
+Dec 15 02:15:37 srv-linux01 sshd[18479]: Failed password for invalid user support from 198.51.100.23 port 58760 ssh2
+Dec 15 02:15:37 srv-linux01 sshd[18479]: error: maximum authentication attempts exceeded for invalid user support from 198.51.100.23 port 58760 ssh2 [preauth]
+Dec 15 02:15:37 srv-linux01 sshd[18479]: Disconnecting authenticating user support 198.51.100.23 port 58760: Too many authentication failures [preauth]
+Dec 15 02:15:41 srv-linux01 sshd[18481]: Failed password for root from 198.51.100.23 port 51597 ssh2
+Dec 15 02:15:44 srv-linux01 sshd[18484]: Invalid user test from 198.51.100.23 port 41041
+Dec 15 02:15:44 srv-linux01 sshd[18484]: Failed password for invalid user test from 198.51.100.23 port 41041 ssh2
+Dec 15 02:15:47 srv-linux01 sshd[18487]: Failed password for root from 198.51.100.23 port 46229 ssh2
+Dec 15 02:15:50 srv-linux01 sshd[18489]: Failed password for root from 198.51.100.23 port 57773 ssh2
+Dec 15 02:15:53 srv-linux01 sshd[18492]: Invalid user support from 198.51.100.23 port 42357
+Dec 15 02:15:53 srv-linux01 sshd[18492]: Failed password for invalid user support from 198.51.100.23 port 42357 ssh2
+Dec 15 02:15:56 srv-linux01 sshd[18494]: Failed password for root from 198.51.100.23 port 57507 ssh2
+Dec 15 02:15:59 srv-linux01 sshd[18497]: Invalid user oracle from 198.51.100.23 port 34725
+Dec 15 02:15:59 srv-linux01 sshd[18497]: Failed password for invalid user oracle from 198.51.100.23 port 34725 ssh2
+Dec 15 02:16:02 srv-linux01 sshd[18499]: Invalid user admin from 198.51.100.23 port 42630
+Dec 15 02:16:02 srv-linux01 sshd[18499]: Failed password for invalid user admin from 198.51.100.23 port 42630 ssh2
+Dec 15 02:16:04 srv-linux01 sshd[18500]: Invalid user oracle from 198.51.100.23 port 55410
+Dec 15 02:16:04 srv-linux01 sshd[18500]: Failed password for invalid user oracle from 198.51.100.23 port 55410 ssh2
+Dec 15 02:16:08 srv-linux01 sshd[18503]: Invalid user admin from 198.51.100.23 port 32619
+Dec 15 02:16:08 srv-linux01 sshd[18503]: Failed password for invalid user admin from 198.51.100.23 port 32619 ssh2
+Dec 15 02:16:12 srv-linux01 sshd[18506]: Invalid user git from 198.51.100.23 port 55308
+Dec 15 02:16:12 srv-linux01 sshd[18506]: Failed password for invalid user git from 198.51.100.23 port 55308 ssh2
+Dec 15 02:16:14 srv-linux01 sshd[18507]: Invalid user support from 198.51.100.23 port 33934
+Dec 15 02:16:14 srv-linux01 sshd[18507]: Failed password for invalid user support from 198.51.100.23 port 33934 ssh2
+Dec 15 02:16:17 srv-linux01 sshd[18508]: Failed password for root from 198.51.100.23 port 42743 ssh2
+2026-12-15T02:16:19+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=support LogonType=3 IpAddress=203.0.113.77 IpPort=64453 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:16:20 srv-linux01 sshd[18510]: Invalid user support from 198.51.100.23 port 32130
+Dec 15 02:16:20 srv-linux01 sshd[18510]: Failed password for invalid user support from 198.51.100.23 port 32130 ssh2
+Dec 15 02:16:23 srv-linux01 sshd[18513]: Invalid user oracle from 198.51.100.23 port 46168
+Dec 15 02:16:23 srv-linux01 sshd[18513]: Failed password for invalid user oracle from 198.51.100.23 port 46168 ssh2
+Dec 15 02:16:23 srv-linux01 sshd[18513]: error: maximum authentication attempts exceeded for invalid user oracle from 198.51.100.23 port 46168 ssh2 [preauth]
+Dec 15 02:16:23 srv-linux01 sshd[18513]: Disconnecting authenticating user oracle 198.51.100.23 port 46168: Too many authentication failures [preauth]
+Dec 15 02:16:25 srv-linux01 sshd[18514]: Invalid user ubuntu from 198.51.100.23 port 40291
+Dec 15 02:16:25 srv-linux01 sshd[18514]: Failed password for invalid user ubuntu from 198.51.100.23 port 40291 ssh2
+Dec 15 02:16:29 srv-linux01 sshd[18517]: Invalid user guest from 198.51.100.23 port 39038
+Dec 15 02:16:29 srv-linux01 sshd[18517]: Failed password for invalid user guest from 198.51.100.23 port 39038 ssh2
+Dec 15 02:16:31 srv-linux01 sshd[18520]: Invalid user test from 198.51.100.23 port 51758
+Dec 15 02:16:31 srv-linux01 sshd[18520]: Failed password for invalid user test from 198.51.100.23 port 51758 ssh2
+2026-12-15T02:16:31+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sql LogonType=3 IpAddress=203.0.113.77 IpPort=50287 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:16:33 srv-linux01 sshd[18521]: Invalid user guest from 198.51.100.23 port 64686
+Dec 15 02:16:33 srv-linux01 sshd[18521]: Failed password for invalid user guest from 198.51.100.23 port 64686 ssh2
+Dec 15 02:16:36 srv-linux01 sshd[18524]: Invalid user ubuntu from 198.51.100.23 port 55506
+Dec 15 02:16:36 srv-linux01 sshd[18524]: Failed password for invalid user ubuntu from 198.51.100.23 port 55506 ssh2
+Dec 15 02:16:40 srv-linux01 sshd[18525]: Invalid user user from 198.51.100.23 port 37409
+Dec 15 02:16:40 srv-linux01 sshd[18525]: Failed password for invalid user user from 198.51.100.23 port 37409 ssh2
+Dec 15 02:16:44 srv-linux01 sshd[18527]: Failed password for root from 198.51.100.23 port 64428 ssh2
+2026-12-15T02:16:44+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=64928 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:16:46 srv-linux01 sshd[18529]: Invalid user ubuntu from 198.51.100.23 port 43032
+Dec 15 02:16:46 srv-linux01 sshd[18529]: Failed password for invalid user ubuntu from 198.51.100.23 port 43032 ssh2
+Dec 15 02:16:49 srv-linux01 sshd[18532]: Failed password for postgres from 198.51.100.23 port 53148 ssh2
+2026-12-15T02:16:50+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=54668 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:16:52 srv-linux01 sshd[18534]: Invalid user guest from 198.51.100.23 port 58415
+Dec 15 02:16:52 srv-linux01 sshd[18534]: Failed password for invalid user guest from 198.51.100.23 port 58415 ssh2
+Dec 15 02:16:55 srv-linux01 sshd[18537]: Invalid user ftpuser from 198.51.100.23 port 46429
+Dec 15 02:16:55 srv-linux01 sshd[18537]: Failed password for invalid user ftpuser from 198.51.100.23 port 46429 ssh2
+Dec 15 02:16:58 srv-linux01 sshd[18540]: Invalid user user from 198.51.100.23 port 58850
+Dec 15 02:16:58 srv-linux01 sshd[18540]: Failed password for invalid user user from 198.51.100.23 port 58850 ssh2
+2026-12-15T02:17:01+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=admin LogonType=3 IpAddress=203.0.113.77 IpPort=55856 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:17:01 srv-linux01 sshd[18543]: Failed password for root from 198.51.100.23 port 60945 ssh2
+Dec 15 02:17:04 srv-linux01 sshd[18545]: Failed password for root from 198.51.100.23 port 60265 ssh2
+2026-12-15T02:17:07+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sa LogonType=3 IpAddress=203.0.113.77 IpPort=50580 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:17:07 srv-linux01 sshd[18547]: Failed password for root from 198.51.100.23 port 52973 ssh2
+Dec 15 02:17:07 srv-linux01 sshd[18547]: error: maximum authentication attempts exceeded for root from 198.51.100.23 port 52973 ssh2 [preauth]
+Dec 15 02:17:07 srv-linux01 sshd[18547]: Disconnecting authenticating user root 198.51.100.23 port 52973: Too many authentication failures [preauth]
+Dec 15 02:17:09 srv-linux01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.15 DST=10.0.0.22 LEN=44 TOS=0x00 TTL=50 PROTO=TCP SPT=31165 DPT=23 WINDOW=1024 SYN
+Dec 15 02:17:11 srv-linux01 sshd[18548]: Invalid user ftpuser from 198.51.100.23 port 49276
+Dec 15 02:17:11 srv-linux01 sshd[18548]: Failed password for invalid user ftpuser from 198.51.100.23 port 49276 ssh2
+Dec 15 02:17:14 srv-linux01 sshd[18550]: Invalid user test from 198.51.100.23 port 47354
+Dec 15 02:17:14 srv-linux01 sshd[18550]: Failed password for invalid user test from 198.51.100.23 port 47354 ssh2
+2026-12-15T02:17:16+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=admin LogonType=3 IpAddress=203.0.113.77 IpPort=51488 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:17:18 srv-linux01 sshd[18552]: Failed password for root from 198.51.100.23 port 49557 ssh2
+Dec 15 02:17:21 srv-linux01 sshd[18553]: Invalid user pi from 198.51.100.23 port 58178
+Dec 15 02:17:21 srv-linux01 sshd[18553]: Failed password for invalid user pi from 198.51.100.23 port 58178 ssh2
+Dec 15 02:17:24 srv-linux01 sshd[18555]: Failed password for postgres from 198.51.100.23 port 58847 ssh2
+Dec 15 02:17:26 srv-linux01 sshd[18557]: Invalid user guest from 198.51.100.23 port 45756
+Dec 15 02:17:26 srv-linux01 sshd[18557]: Failed password for invalid user guest from 198.51.100.23 port 45756 ssh2
+2026-12-15T02:17:28+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=support LogonType=3 IpAddress=203.0.113.77 IpPort=54643 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:17:29 srv-linux01 sshd[18559]: Failed password for postgres from 198.51.100.23 port 35934 ssh2
+Dec 15 02:17:32 srv-linux01 sshd[18562]: Failed password for root from 198.51.100.23 port 49501 ssh2
+Dec 15 02:17:36 srv-linux01 sshd[18565]: Failed password for root from 198.51.100.23 port 53889 ssh2
+2026-12-15T02:17:38+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sql LogonType=3 IpAddress=203.0.113.77 IpPort=56950 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:17:39 srv-linux01 sshd[18567]: Invalid user git from 198.51.100.23 port 63191
+Dec 15 02:17:39 srv-linux01 sshd[18567]: Failed password for invalid user git from 198.51.100.23 port 63191 ssh2
+Dec 15 02:17:42 srv-linux01 sshd[18570]: Failed password for root from 198.51.100.23 port 46409 ssh2
+Dec 15 02:17:44 srv-linux01 sshd[18571]: Invalid user test from 198.51.100.23 port 53404
+Dec 15 02:17:44 srv-linux01 sshd[18571]: Failed password for invalid user test from 198.51.100.23 port 53404 ssh2
+Dec 15 02:17:47 srv-linux01 sshd[18574]: Invalid user ftpuser from 198.51.100.23 port 50147
+Dec 15 02:17:47 srv-linux01 sshd[18574]: Failed password for invalid user ftpuser from 198.51.100.23 port 50147 ssh2
+2026-12-15T02:17:48+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=60686 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:17:51 srv-linux01 sshd[18577]: Failed password for root from 198.51.100.23 port 44298 ssh2
+Dec 15 02:17:54 srv-linux01 sshd[18579]: Failed password for root from 198.51.100.23 port 42212 ssh2
+Dec 15 02:17:54 srv-linux01 sshd[18579]: error: maximum authentication attempts exceeded for root from 198.51.100.23 port 42212 ssh2 [preauth]
+Dec 15 02:17:54 srv-linux01 sshd[18579]: Disconnecting authenticating user root 198.51.100.23 port 42212: Too many authentication failures [preauth]
+2026-12-15T02:17:55+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=scanner LogonType=3 IpAddress=203.0.113.77 IpPort=64357 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:17:58 srv-linux01 sshd[18582]: Invalid user ftpuser from 198.51.100.23 port 45524
+Dec 15 02:17:58 srv-linux01 sshd[18582]: Failed password for invalid user ftpuser from 198.51.100.23 port 45524 ssh2
+Dec 15 02:18:02 srv-linux01 sshd[18585]: Invalid user oracle from 198.51.100.23 port 37523
+Dec 15 02:18:02 srv-linux01 sshd[18585]: Failed password for invalid user oracle from 198.51.100.23 port 37523 ssh2
+2026-12-15T02:18:02+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=49647 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:18:04 srv-linux01 sshd[18586]: Invalid user support from 198.51.100.23 port 40732
+Dec 15 02:18:04 srv-linux01 sshd[18586]: Failed password for invalid user support from 198.51.100.23 port 40732 ssh2
+Dec 15 02:18:06 srv-linux01 sshd[18587]: Invalid user git from 198.51.100.23 port 34914
+Dec 15 02:18:06 srv-linux01 sshd[18587]: Failed password for invalid user git from 198.51.100.23 port 34914 ssh2
+Dec 15 02:18:10 srv-linux01 sshd[18589]: Invalid user support from 198.51.100.23 port 47162
+Dec 15 02:18:10 srv-linux01 sshd[18589]: Failed password for invalid user support from 198.51.100.23 port 47162 ssh2
+2026-12-15T02:18:11+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sql LogonType=3 IpAddress=203.0.113.77 IpPort=52080 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:18:13 srv-linux01 sshd[18591]: Failed password for postgres from 198.51.100.23 port 54515 ssh2
+Dec 15 02:18:16 srv-linux01 sshd[18593]: Invalid user guest from 198.51.100.23 port 48734
+Dec 15 02:18:16 srv-linux01 sshd[18593]: Failed password for invalid user guest from 198.51.100.23 port 48734 ssh2
+Dec 15 02:18:19 srv-linux01 sshd[18596]: Invalid user test from 198.51.100.23 port 34406
+Dec 15 02:18:19 srv-linux01 sshd[18596]: Failed password for invalid user test from 198.51.100.23 port 34406 ssh2
+2026-12-15T02:18:20+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sa LogonType=3 IpAddress=203.0.113.77 IpPort=55000 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:18:22 srv-linux01 sshd[18555]: Failed password for a.durand from 10.0.0.37 port 49822 ssh2
+Dec 15 02:18:22 srv-linux01 sshd[18598]: Failed password for root from 198.51.100.23 port 63501 ssh2
+Dec 15 02:18:25 srv-linux01 sshd[18600]: Invalid user ftpuser from 198.51.100.23 port 45024
+Dec 15 02:18:25 srv-linux01 sshd[18600]: Failed password for invalid user ftpuser from 198.51.100.23 port 45024 ssh2
+Dec 15 02:18:27 srv-linux01 sshd[18555]: Accepted password for a.durand from 10.0.0.37 port 49822 ssh2
+Dec 15 02:18:27 srv-linux01 sshd[18555]: pam_unix(sshd:session): session opened for user a.durand(uid=1003) by (uid=0)
+2026-12-15T02:18:27+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=55684 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:18:27 srv-linux01 sshd[18601]: Invalid user pi from 198.51.100.23 port 51927
+Dec 15 02:18:27 srv-linux01 sshd[18601]: Failed password for invalid user pi from 198.51.100.23 port 51927 ssh2
+Dec 15 02:18:30 srv-linux01 sshd[18604]: Invalid user git from 198.51.100.23 port 36230
+Dec 15 02:18:30 srv-linux01 sshd[18604]: Failed password for invalid user git from 198.51.100.23 port 36230 ssh2
+Dec 15 02:18:34 srv-linux01 sshd[18606]: Invalid user support from 198.51.100.23 port 51569
+Dec 15 02:18:34 srv-linux01 sshd[18606]: Failed password for invalid user support from 198.51.100.23 port 51569 ssh2
+2026-12-15T02:18:36+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=user LogonType=3 IpAddress=203.0.113.77 IpPort=62253 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:18:37 srv-linux01 sshd[18608]: Invalid user support from 198.51.100.23 port 53305
+Dec 15 02:18:37 srv-linux01 sshd[18608]: Failed password for invalid user support from 198.51.100.23 port 53305 ssh2
+2026-12-15T02:18:40+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=s.martin LogonType=10 IpAddress=10.0.0.41 IpPort=53012 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:18:40 srv-linux01 sshd[18609]: Failed password for postgres from 198.51.100.23 port 55598 ssh2
+Dec 15 02:18:40 srv-linux01 sshd[18609]: error: maximum authentication attempts exceeded for postgres from 198.51.100.23 port 55598 ssh2 [preauth]
+Dec 15 02:18:40 srv-linux01 sshd[18609]: Disconnecting authenticating user postgres 198.51.100.23 port 55598: Too many authentication failures [preauth]
+Dec 15 02:18:42 srv-linux01 sshd[18612]: Invalid user admin from 198.51.100.23 port 48874
+Dec 15 02:18:42 srv-linux01 sshd[18612]: Failed password for invalid user admin from 198.51.100.23 port 48874 ssh2
+2026-12-15T02:18:44+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=test LogonType=3 IpAddress=203.0.113.77 IpPort=54687 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:18:45 srv-linux01 sshd[18615]: Invalid user pi from 198.51.100.23 port 38970
+Dec 15 02:18:45 srv-linux01 sshd[18615]: Failed password for invalid user pi from 198.51.100.23 port 38970 ssh2
+2026-12-15T02:18:48+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=s.martin LogonType=10 IpAddress=10.0.0.41 IpPort=53015 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:18:49 srv-linux01 sshd[18616]: Failed password for root from 198.51.100.23 port 62396 ssh2
+Dec 15 02:18:51 srv-linux01 sshd[18619]: Invalid user support from 198.51.100.23 port 40289
+Dec 15 02:18:51 srv-linux01 sshd[18619]: Failed password for invalid user support from 198.51.100.23 port 40289 ssh2
+2026-12-15T02:18:54+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=60435 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:18:54 srv-linux01 sshd[18620]: Invalid user test from 198.51.100.23 port 64019
+Dec 15 02:18:54 srv-linux01 sshd[18620]: Failed password for invalid user test from 198.51.100.23 port 64019 ssh2
+2026-12-15T02:18:55+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4624 AuditSuccess TargetUserName=s.martin LogonType=10 IpAddress=10.0.0.41 IpPort=53018 Status=- SubStatus=- WorkstationName=-
+Dec 15 02:18:57 srv-linux01 sshd[18623]: Failed password for postgres from 198.51.100.23 port 55838 ssh2
+Dec 15 02:19:00 srv-linux01 sshd[18626]: Invalid user admin from 198.51.100.23 port 41960
+Dec 15 02:19:00 srv-linux01 sshd[18626]: Failed password for invalid user admin from 198.51.100.23 port 41960 ssh2
+2026-12-15T02:19:00+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=guest LogonType=3 IpAddress=203.0.113.77 IpPort=53421 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:19:03 srv-linux01 sshd[18627]: Failed password for root from 198.51.100.23 port 41435 ssh2
+Dec 15 02:19:06 srv-linux01 sshd[18629]: Failed password for root from 198.51.100.23 port 34262 ssh2
+Dec 15 02:19:10 srv-linux01 sshd[18631]: Invalid user admin from 198.51.100.23 port 41121
+Dec 15 02:19:10 srv-linux01 sshd[18631]: Failed password for invalid user admin from 198.51.100.23 port 41121 ssh2
+2026-12-15T02:19:13+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sa LogonType=3 IpAddress=203.0.113.77 IpPort=57121 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:19:14 srv-linux01 sshd[18633]: Invalid user user from 198.51.100.23 port 40387
+Dec 15 02:19:14 srv-linux01 sshd[18633]: Failed password for invalid user user from 198.51.100.23 port 40387 ssh2
+Dec 15 02:19:16 srv-linux01 sshd[18636]: Failed password for root from 198.51.100.23 port 44165 ssh2
+Dec 15 02:19:19 srv-linux01 sshd[18638]: Invalid user guest from 198.51.100.23 port 33901
+Dec 15 02:19:19 srv-linux01 sshd[18638]: Failed password for invalid user guest from 198.51.100.23 port 33901 ssh2
+Dec 15 02:19:21 srv-linux01 sshd[18640]: Invalid user user from 198.51.100.23 port 38028
+Dec 15 02:19:21 srv-linux01 sshd[18640]: Failed password for invalid user user from 198.51.100.23 port 38028 ssh2
+Dec 15 02:19:24 srv-linux01 sshd[18642]: Invalid user git from 198.51.100.23 port 42159
+Dec 15 02:19:24 srv-linux01 sshd[18642]: Failed password for invalid user git from 198.51.100.23 port 42159 ssh2
+Dec 15 02:19:24 srv-linux01 sshd[18642]: error: maximum authentication attempts exceeded for invalid user git from 198.51.100.23 port 42159 ssh2 [preauth]
+Dec 15 02:19:24 srv-linux01 sshd[18642]: Disconnecting authenticating user git 198.51.100.23 port 42159: Too many authentication failures [preauth]
+2026-12-15T02:19:25+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=backup LogonType=3 IpAddress=203.0.113.77 IpPort=54033 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:19:27 srv-linux01 sshd[18644]: Invalid user support from 198.51.100.23 port 34639
+Dec 15 02:19:27 srv-linux01 sshd[18644]: Failed password for invalid user support from 198.51.100.23 port 34639 ssh2
+Dec 15 02:19:29 srv-linux01 sshd[18647]: Failed password for root from 198.51.100.23 port 55135 ssh2
+Dec 15 02:19:32 srv-linux01 sshd[18648]: Invalid user test from 198.51.100.23 port 53546
+Dec 15 02:19:32 srv-linux01 sshd[18648]: Failed password for invalid user test from 198.51.100.23 port 53546 ssh2
+Dec 15 02:19:35 srv-linux01 sshd[18650]: Invalid user admin from 198.51.100.23 port 37901
+Dec 15 02:19:35 srv-linux01 sshd[18650]: Failed password for invalid user admin from 198.51.100.23 port 37901 ssh2
+2026-12-15T02:19:36+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=user LogonType=3 IpAddress=203.0.113.77 IpPort=54909 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:19:38 srv-linux01 sshd[18651]: Invalid user admin from 198.51.100.23 port 43184
+Dec 15 02:19:38 srv-linux01 sshd[18651]: Failed password for invalid user admin from 198.51.100.23 port 43184 ssh2
+Dec 15 02:19:40 srv-linux01 sshd[18653]: Invalid user guest from 198.51.100.23 port 45940
+Dec 15 02:19:40 srv-linux01 sshd[18653]: Failed password for invalid user guest from 198.51.100.23 port 45940 ssh2
+Dec 15 02:19:43 srv-linux01 sshd[18655]: Invalid user git from 198.51.100.23 port 59733
+Dec 15 02:19:43 srv-linux01 sshd[18655]: Failed password for invalid user git from 198.51.100.23 port 59733 ssh2
+2026-12-15T02:19:45+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=53696 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:19:46 srv-linux01 sshd[18658]: Invalid user admin from 198.51.100.23 port 52231
+Dec 15 02:19:46 srv-linux01 sshd[18658]: Failed password for invalid user admin from 198.51.100.23 port 52231 ssh2
+Dec 15 02:19:50 srv-linux01 sshd[18659]: Invalid user guest from 198.51.100.23 port 38013
+Dec 15 02:19:50 srv-linux01 sshd[18659]: Failed password for invalid user guest from 198.51.100.23 port 38013 ssh2
+2026-12-15T02:19:51+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=scanner LogonType=3 IpAddress=203.0.113.77 IpPort=52087 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:19:53 srv-linux01 sshd[18661]: Failed password for root from 198.51.100.23 port 37165 ssh2
+Dec 15 02:19:57 srv-linux01 sshd[18662]: Invalid user admin from 198.51.100.23 port 39546
+Dec 15 02:19:57 srv-linux01 sshd[18662]: Failed password for invalid user admin from 198.51.100.23 port 39546 ssh2
+Dec 15 02:19:59 srv-linux01 sshd[18664]: Invalid user git from 198.51.100.23 port 44405
+Dec 15 02:19:59 srv-linux01 sshd[18664]: Failed password for invalid user git from 198.51.100.23 port 44405 ssh2
+2026-12-15T02:20:00+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4624 AuditSuccess TargetUserName=SYSTEM LogonType=5 IpAddress=- IpPort=- Status=- SubStatus=- WorkstationName=-
+Dec 15 02:20:01 srv-linux01 sshd[18666]: Failed password for root from 198.51.100.23 port 49611 ssh2
+2026-12-15T02:20:04+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=backup LogonType=3 IpAddress=203.0.113.77 IpPort=62869 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:20:05 srv-linux01 sshd[18668]: Invalid user pi from 198.51.100.23 port 32624
+Dec 15 02:20:05 srv-linux01 sshd[18668]: Failed password for invalid user pi from 198.51.100.23 port 32624 ssh2
+Dec 15 02:20:08 srv-linux01 sshd[18670]: Invalid user test from 198.51.100.23 port 55211
+Dec 15 02:20:08 srv-linux01 sshd[18670]: Failed password for invalid user test from 198.51.100.23 port 55211 ssh2
+Dec 15 02:20:08 srv-linux01 sshd[18670]: error: maximum authentication attempts exceeded for invalid user test from 198.51.100.23 port 55211 ssh2 [preauth]
+Dec 15 02:20:08 srv-linux01 sshd[18670]: Disconnecting authenticating user test 198.51.100.23 port 55211: Too many authentication failures [preauth]
+Dec 15 02:20:12 srv-linux01 sshd[18673]: Failed password for root from 198.51.100.23 port 41436 ssh2
+Dec 15 02:20:14 srv-linux01 sshd[18675]: Invalid user user from 198.51.100.23 port 61885
+Dec 15 02:20:14 srv-linux01 sshd[18675]: Failed password for invalid user user from 198.51.100.23 port 61885 ssh2
+2026-12-15T02:20:15+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=user LogonType=3 IpAddress=203.0.113.77 IpPort=60816 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:20:17 srv-linux01 sshd[18677]: Failed password for root from 198.51.100.23 port 53381 ssh2
+2026-12-15T02:20:21+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=test LogonType=3 IpAddress=203.0.113.77 IpPort=49840 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:20:21 srv-linux01 sshd[18679]: Failed password for root from 198.51.100.23 port 62211 ssh2
+Dec 15 02:20:24 srv-linux01 sshd[18681]: Invalid user support from 198.51.100.23 port 38442
+Dec 15 02:20:24 srv-linux01 sshd[18681]: Failed password for invalid user support from 198.51.100.23 port 38442 ssh2
+Dec 15 02:20:27 srv-linux01 sshd[18682]: Failed password for root from 198.51.100.23 port 34744 ssh2
+Dec 15 02:20:30 srv-linux01 sshd[18684]: Invalid user ftpuser from 198.51.100.23 port 39130
+Dec 15 02:20:30 srv-linux01 sshd[18684]: Failed password for invalid user ftpuser from 198.51.100.23 port 39130 ssh2
+2026-12-15T02:20:32+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=52939 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:20:33 srv-linux01 sshd[18687]: Invalid user ftpuser from 198.51.100.23 port 63367
+Dec 15 02:20:33 srv-linux01 sshd[18687]: Failed password for invalid user ftpuser from 198.51.100.23 port 63367 ssh2
+Dec 15 02:20:35 srv-linux01 sshd[18688]: Failed password for postgres from 198.51.100.23 port 40802 ssh2
+Dec 15 02:20:38 srv-linux01 sshd[18691]: Failed password for root from 198.51.100.23 port 43021 ssh2
+2026-12-15T02:20:40+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=59104 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+Dec 15 02:20:41 srv-linux01 sshd[18694]: Failed password for root from 198.51.100.23 port 35027 ssh2
+Dec 15 02:20:45 srv-linux01 sshd[18697]: Invalid user support from 198.51.100.23 port 39843
+Dec 15 02:20:45 srv-linux01 sshd[18697]: Failed password for invalid user support from 198.51.100.23 port 39843 ssh2
+Dec 15 02:20:49 srv-linux01 sshd[18699]: Failed password for postgres from 198.51.100.23 port 42042 ssh2
+2026-12-15T02:20:51+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sa LogonType=3 IpAddress=203.0.113.77 IpPort=55038 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:20:53 srv-linux01 sshd[18702]: Invalid user ubuntu from 198.51.100.23 port 53119
+Dec 15 02:20:53 srv-linux01 sshd[18702]: Failed password for invalid user ubuntu from 198.51.100.23 port 53119 ssh2
+Dec 15 02:20:57 srv-linux01 sshd[18703]: Invalid user ubuntu from 198.51.100.23 port 58216
+Dec 15 02:20:57 srv-linux01 sshd[18703]: Failed password for invalid user ubuntu from 198.51.100.23 port 58216 ssh2
+Dec 15 02:20:57 srv-linux01 sshd[18703]: error: maximum authentication attempts exceeded for invalid user ubuntu from 198.51.100.23 port 58216 ssh2 [preauth]
+Dec 15 02:20:57 srv-linux01 sshd[18703]: Disconnecting authenticating user ubuntu 198.51.100.23 port 58216: Too many authentication failures [preauth]
+2026-12-15T02:20:59+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sql LogonType=3 IpAddress=203.0.113.77 IpPort=49495 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:21:00 srv-linux01 sshd[18704]: Failed password for postgres from 198.51.100.23 port 59450 ssh2
+Dec 15 02:21:03 srv-linux01 sshd[18705]: Invalid user admin from 198.51.100.23 port 60739
+Dec 15 02:21:03 srv-linux01 sshd[18705]: Failed password for invalid user admin from 198.51.100.23 port 60739 ssh2
+Dec 15 02:21:06 srv-linux01 sshd[18707]: Invalid user guest from 198.51.100.23 port 57009
+Dec 15 02:21:06 srv-linux01 sshd[18707]: Failed password for invalid user guest from 198.51.100.23 port 57009 ssh2
+Dec 15 02:21:10 srv-linux01 sshd[18709]: Invalid user guest from 198.51.100.23 port 46323
+Dec 15 02:21:10 srv-linux01 sshd[18709]: Failed password for invalid user guest from 198.51.100.23 port 46323 ssh2
+2026-12-15T02:21:11+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=user LogonType=3 IpAddress=203.0.113.77 IpPort=54903 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:21:13 srv-linux01 sshd[18710]: Invalid user support from 198.51.100.23 port 62501
+Dec 15 02:21:13 srv-linux01 sshd[18710]: Failed password for invalid user support from 198.51.100.23 port 62501 ssh2
+Dec 15 02:21:16 srv-linux01 sshd[18712]: Invalid user support from 198.51.100.23 port 52570
+Dec 15 02:21:16 srv-linux01 sshd[18712]: Failed password for invalid user support from 198.51.100.23 port 52570 ssh2
+Dec 15 02:21:19 srv-linux01 sshd[18715]: Failed password for root from 198.51.100.23 port 55164 ssh2
+2026-12-15T02:21:22+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sa LogonType=3 IpAddress=203.0.113.77 IpPort=52333 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:21:23 srv-linux01 sshd[18718]: Invalid user admin from 198.51.100.23 port 40006
+Dec 15 02:21:23 srv-linux01 sshd[18718]: Failed password for invalid user admin from 198.51.100.23 port 40006 ssh2
+Dec 15 02:21:26 srv-linux01 sshd[18721]: Invalid user admin from 198.51.100.23 port 36979
+Dec 15 02:21:26 srv-linux01 sshd[18721]: Failed password for invalid user admin from 198.51.100.23 port 36979 ssh2
+Dec 15 02:21:28 srv-linux01 sshd[18722]: Invalid user pi from 198.51.100.23 port 39278
+Dec 15 02:21:28 srv-linux01 sshd[18722]: Failed password for invalid user pi from 198.51.100.23 port 39278 ssh2
+2026-12-15T02:21:30+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=backup LogonType=3 IpAddress=203.0.113.77 IpPort=54366 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:21:32 srv-linux01 sshd[18723]: Invalid user git from 198.51.100.23 port 58274
+Dec 15 02:21:32 srv-linux01 sshd[18723]: Failed password for invalid user git from 198.51.100.23 port 58274 ssh2
+Dec 15 02:21:34 srv-linux01 sshd[18724]: Failed password for root from 198.51.100.23 port 49214 ssh2
+Dec 15 02:21:37 srv-linux01 sshd[18726]: Invalid user user from 198.51.100.23 port 37541
+Dec 15 02:21:37 srv-linux01 sshd[18726]: Failed password for invalid user user from 198.51.100.23 port 37541 ssh2
+Dec 15 02:21:39 srv-linux01 sshd[18729]: Failed password for root from 198.51.100.23 port 46323 ssh2
+2026-12-15T02:21:40+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sql LogonType=3 IpAddress=203.0.113.77 IpPort=64818 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:21:43 srv-linux01 sshd[18732]: Failed password for root from 198.51.100.23 port 61320 ssh2
+Dec 15 02:21:43 srv-linux01 sshd[18732]: error: maximum authentication attempts exceeded for root from 198.51.100.23 port 61320 ssh2 [preauth]
+Dec 15 02:21:43 srv-linux01 sshd[18732]: Disconnecting authenticating user root 198.51.100.23 port 61320: Too many authentication failures [preauth]
+2026-12-15T02:21:47+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=49282 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+2026-12-15T02:21:58+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=admin LogonType=3 IpAddress=203.0.113.77 IpPort=53989 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:22:06+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=admin LogonType=3 IpAddress=203.0.113.77 IpPort=49816 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:22:15+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=admin LogonType=3 IpAddress=203.0.113.77 IpPort=54085 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:22:24+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=test LogonType=3 IpAddress=203.0.113.77 IpPort=49316 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+Dec 15 02:22:31 srv-linux01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.88 DST=10.0.0.22 LEN=44 TOS=0x00 TTL=50 PROTO=TCP SPT=41654 DPT=5900 WINDOW=1024 SYN
+2026-12-15T02:22:33+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=52305 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+2026-12-15T02:22:41+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=user LogonType=3 IpAddress=203.0.113.77 IpPort=63695 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:22:53+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=scanner LogonType=3 IpAddress=203.0.113.77 IpPort=58120 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:23:02+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=backup LogonType=3 IpAddress=203.0.113.77 IpPort=58897 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:23:09+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=support LogonType=3 IpAddress=203.0.113.77 IpPort=62601 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:23:19+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=user LogonType=3 IpAddress=203.0.113.77 IpPort=54662 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:23:25+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sql LogonType=3 IpAddress=203.0.113.77 IpPort=50155 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:23:33+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=support LogonType=3 IpAddress=203.0.113.77 IpPort=58801 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:23:44+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=guest LogonType=3 IpAddress=203.0.113.77 IpPort=62369 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:23:51+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=support LogonType=3 IpAddress=203.0.113.77 IpPort=59815 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:23:58+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=Administrator LogonType=3 IpAddress=203.0.113.77 IpPort=56683 Status=0xC000006D SubStatus=0xC000006A WorkstationName=-
+2026-12-15T02:24:07+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sa LogonType=3 IpAddress=203.0.113.77 IpPort=60137 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:24:18+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=scanner LogonType=3 IpAddress=203.0.113.77 IpPort=55956 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:24:28+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=admin LogonType=3 IpAddress=203.0.113.77 IpPort=61539 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:24:39+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=user LogonType=3 IpAddress=203.0.113.77 IpPort=63968 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:24:47+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sql LogonType=3 IpAddress=203.0.113.77 IpPort=59048 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:24:53+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sa LogonType=3 IpAddress=203.0.113.77 IpPort=55554 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:25:01+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=scanner LogonType=3 IpAddress=203.0.113.77 IpPort=53249 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:25:10+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=scanner LogonType=3 IpAddress=203.0.113.77 IpPort=65434 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
+2026-12-15T02:25:21+01:00 srv-win01 Microsoft-Windows-Security-Auditing EventID=4625 AuditFailure TargetUserName=sa LogonType=3 IpAddress=203.0.113.77 IpPort=59215 Status=0xC000006D SubStatus=0xC0000064 WorkstationName=-
