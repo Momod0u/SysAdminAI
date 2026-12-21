@@ -20,3 +20,5 @@ audit/
 *.log
 !data/sample_logs.txt
 historique.db
+
+!tests/*.log

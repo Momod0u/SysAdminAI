@@ -1,0 +1,2 @@
+Dec 17 10:00:00 srv-web01 systemd[1]: nginx.service: Deactivated successfully.
+Dec 17 10:00:00 srv-web01 systemd[1]: Stopped nginx.service - A high performance web server.

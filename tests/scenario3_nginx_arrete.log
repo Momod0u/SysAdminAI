@@ -1,0 +1,72 @@
+2026/12/15 14:00:01 [warn] 981#981: 4096 worker_connections exceed open file resource limit: 1024
+198.51.100.126 - - [15/Dec/2026:14:00:21 +0100] "GET /static/app.css HTTP/1.1" 200 37116 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+203.0.113.38 - - [15/Dec/2026:14:00:49 +0100] "GET /static/app.js HTTP/1.1" 200 33462 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+203.0.113.59 - - [15/Dec/2026:14:01:15 +0100] "GET /static/app.css HTTP/1.1" 200 1184 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+198.51.100.104 - - [15/Dec/2026:14:01:46 +0100] "GET /api/cart HTTP/1.1" 200 16291 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.55 - - [15/Dec/2026:14:02:13 +0100] "GET /checkout HTTP/1.1" 200 7311 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+203.0.113.32 - - [15/Dec/2026:14:02:34 +0100] "GET /api/cart HTTP/1.1" 304 31290 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+198.51.100.115 - - [15/Dec/2026:14:03:02 +0100] "GET /produits HTTP/1.1" 200 2336 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.22 - - [15/Dec/2026:14:03:19 +0100] "GET / HTTP/1.1" 200 26353 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+198.51.100.126 - - [15/Dec/2026:14:03:48 +0100] "GET /panier HTTP/1.1" 200 27586 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+203.0.113.49 - - [15/Dec/2026:14:04:13 +0100] "GET / HTTP/1.1" 200 4646 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+198.51.100.108 - - [15/Dec/2026:14:04:32 +0100] "GET /static/app.js HTTP/1.1" 304 6823 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.34 - - [15/Dec/2026:14:04:50 +0100] "GET /checkout HTTP/1.1" 304 22640 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.25 - - [15/Dec/2026:14:05:10 +0100] "GET / HTTP/1.1" 200 15812 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+198.51.100.109 - - [15/Dec/2026:14:05:39 +0100] "GET /checkout HTTP/1.1" 200 36393 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+203.0.113.21 - - [15/Dec/2026:14:05:58 +0100] "GET / HTTP/1.1" 304 28024 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+198.51.100.113 - - [15/Dec/2026:14:06:27 +0100] "GET / HTTP/1.1" 304 31467 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+203.0.113.16 - - [15/Dec/2026:14:06:45 +0100] "GET /api/cart HTTP/1.1" 200 28359 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.42 - - [15/Dec/2026:14:07:02 +0100] "GET /static/app.js HTTP/1.1" 200 28127 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+203.0.113.31 - - [15/Dec/2026:14:07:28 +0100] "GET / HTTP/1.1" 200 39785 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.43 - - [15/Dec/2026:14:07:52 +0100] "GET /checkout HTTP/1.1" 304 7006 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.56 - - [15/Dec/2026:14:08:14 +0100] "GET /checkout HTTP/1.1" 200 27201 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+198.51.100.123 - - [15/Dec/2026:14:08:31 +0100] "GET /checkout HTTP/1.1" 200 21216 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+203.0.113.39 - - [15/Dec/2026:14:08:55 +0100] "GET /static/app.js HTTP/1.1" 200 34874 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 14:09:12 srv-web01 php8.1-fpm[702]: [15-Dec-2026 14:09:12] WARNING: [pool www] server reached pm.max_children setting (5), consider raising it
+203.0.113.14 - - [15/Dec/2026:14:09:18 +0100] "GET /static/app.css HTTP/1.1" 200 34859 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+198.51.100.102 - - [15/Dec/2026:14:09:42 +0100] "GET /static/app.js HTTP/1.1" 200 13927 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 14:10:03 srv-web01 php8.1-fpm[702]: [15-Dec-2026 14:10:03] WARNING: [pool www] server reached pm.max_children setting (5), consider raising it
+203.0.113.30 - - [15/Dec/2026:14:10:11 +0100] "GET /panier HTTP/1.1" 200 17698 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+198.51.100.127 - - [15/Dec/2026:14:10:29 +0100] "GET /produits HTTP/1.1" 200 13281 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 14:10:41 srv-web01 php8.1-fpm[702]: [15-Dec-2026 14:10:41] WARNING: [pool www] server reached pm.max_children setting (5), consider raising it
+198.51.100.139 - - [15/Dec/2026:14:10:54 +0100] "GET /panier HTTP/1.1" 200 22348 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 14:11:20 srv-web01 php8.1-fpm[702]: [15-Dec-2026 14:11:20] WARNING: [pool www] server reached pm.max_children setting (5), consider raising it
+Dec 15 14:12:41 srv-web01 kernel: php-fpm8.1 invoked oom-killer: gfp_mask=0x100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+Dec 15 14:12:41 srv-web01 kernel: Out of memory: Killed process 981 (nginx) total-vm:98304kB, anon-rss:2048kB, file-rss:1204kB, shmem-rss:0kB, UID:0 pgtables:112kB oom_score_adj:0
+Dec 15 14:12:42 srv-web01 systemd[1]: nginx.service: Main process exited, code=killed, status=9/KILL
+Dec 15 14:12:42 srv-web01 systemd[1]: nginx.service: Failed with result 'signal'.
+Dec 15 14:13:00 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 1)
+Dec 15 14:13:01 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 1)
+Dec 15 14:13:22 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.15 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=50 PROTO=TCP SPT=51199 DPT=23 WINDOW=1024 SYN
+Dec 15 14:13:30 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 2)
+Dec 15 14:13:31 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 2)
+Dec 15 14:14:00 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 3)
+Dec 15 14:14:01 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 3)
+Dec 15 14:14:01 srv-web01 CRON[20411]: (root) CMD ([ -x /usr/lib/php/sessionclean ] && /usr/lib/php/sessionclean)
+Dec 15 14:14:30 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 4)
+Dec 15 14:14:31 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 4)
+Dec 15 14:15:00 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 5)
+Dec 15 14:15:01 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 5)
+Dec 15 14:15:02 srv-web01 monitor-agent[612]: ALERT: service nginx DOWN since 14:12:42 (5 consecutive failures on :80 and :443)
+Dec 15 14:15:07 srv-web01 systemd-timesyncd[540]: Timed out waiting for reply from 91.189.91.157:123 (ntp.ubuntu.com).
+Dec 15 14:15:30 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 6)
+Dec 15 14:15:31 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 6)
+Dec 15 14:15:48 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.88 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=50 PROTO=TCP SPT=43903 DPT=23 WINDOW=1024 SYN
+Dec 15 14:16:00 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 7)
+Dec 15 14:16:01 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 7)
+Dec 15 14:16:10 srv-web01 monitor-agent[612]: WARN ping gateway 10.0.0.1 latency 118ms (threshold 100ms) - transient
+Dec 15 14:16:30 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 8)
+Dec 15 14:16:31 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 8)
+Dec 15 14:17:00 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 9)
+Dec 15 14:17:01 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 9)
+Dec 15 14:17:30 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 10)
+Dec 15 14:17:31 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 10)
+Dec 15 14:17:31 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.15 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=50 PROTO=TCP SPT=50062 DPT=23 WINDOW=1024 SYN
+Dec 15 14:18:00 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 11)
+Dec 15 14:18:01 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 11)
+Dec 15 14:18:30 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 12)
+Dec 15 14:18:31 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 12)
+Dec 15 14:19:00 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 13)
+Dec 15 14:19:01 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 13)
+Dec 15 14:19:30 srv-web01 monitor-agent[612]: CHECK http://srv-web01:80/ FAILED: Connection refused (consecutive failures: 14)
+Dec 15 14:19:31 srv-web01 monitor-agent[612]: CHECK https://srv-web01:443/ FAILED: Connection refused (consecutive failures: 14)

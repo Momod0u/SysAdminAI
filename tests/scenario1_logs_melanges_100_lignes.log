@@ -1,0 +1,100 @@
+203.0.113.20 - - [15/Dec/2026:08:57:05 +0100] "GET /contact HTTP/1.1" 200 16754 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+Dec 15 08:32:20 srv-web01 sshd[20310]: pam_unix(sshd:session): session opened for user deploy(uid=1002) by (uid=0)
+198.51.100.115 - - [15/Dec/2026:08:31:51 +0100] "GET /login HTTP/1.1" 200 28969 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 08:47:12 srv-web01 systemd-resolved[612]: Using degraded feature set UDP instead of TCP for DNS server 10.0.0.2.
+198.51.100.119 - - [15/Dec/2026:08:09:12 +0100] "GET /contact HTTP/1.1" 200 31509 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+198.51.100.135 - - [15/Dec/2026:08:28:31 +0100] "GET /panier HTTP/1.1" 200 9382 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+198.51.100.114 - - [15/Dec/2026:08:20:53 +0100] "GET /api/products HTTP/1.1" 200 26097 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+Dec 15 08:51:07 srv-db01 kernel: Out of memory: Killed process 4412 (postgres) total-vm:4194304kB, anon-rss:3145728kB, file-rss:0kB, shmem-rss:12288kB, UID:114
+Dec 15 08:21:27 srv-web01 sshd[20112]: Failed password for postgres from 198.51.100.44 port 55372 ssh2
+198.51.100.137 - - [15/Dec/2026:08:22:22 +0100] "GET /static/app.css HTTP/1.1" 200 30012 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 08:42:21 srv-web01 sshd[20211]: Failed password for jdupont from 10.0.0.15 port 52814 ssh2
+Dec 15 08:30:01 srv-web01 CRON[19830]: (root) CMD (/usr/local/bin/error-report.sh --summary >/dev/null 2>&1)
+2026/12/15 08:36:56 [error] 1021#1021: *4507 connect() failed (111: Connection refused) while connecting to upstream, client: 198.51.100.104, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+Dec 15 08:12:40 srv-web01 systemd-resolved[612]: Using degraded feature set UDP instead of TCP for DNS server 10.0.0.2.
+Dec 15 08:55:01 srv-web01 CRON[19855]: (root) CMD (/usr/local/bin/error-report.sh --summary >/dev/null 2>&1)
+2026/12/15 08:35:31 [error] 1021#1021: *4501 connect() failed (111: Connection refused) while connecting to upstream, client: 198.51.100.118, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+Dec 15 08:58:00 srv-db01 df-monitor[905]: WARNING: /var/lib/postgresql usage at 91% (threshold 80%)
+Dec 15 08:50:02 srv-web01 logrotate[19950]: error log /var/log/nginx/error.log : no rotation needed
+203.0.113.44 - - [15/Dec/2026:08:56:47 +0100] "GET / HTTP/1.1" 200 2681 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+Dec 15 08:51:07 srv-db01 postgres[1450]: [12-1] LOG:  server process (PID 4412) was terminated by signal 9: Killed
+198.51.100.103 - - [15/Dec/2026:08:57:38 +0100] "GET /favicon.ico HTTP/1.1" 404 153 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+198.51.100.126 - - [15/Dec/2026:08:44:45 +0100] "GET /login HTTP/1.1" 200 34780 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+203.0.113.19 - - [15/Dec/2026:08:26:34 +0100] "GET / HTTP/1.1" 200 23254 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 08:20:35 srv-web01 sshd[20103]: Failed password for invalid user oracle from 198.51.100.44 port 64171 ssh2
+Dec 15 08:20:43 srv-web01 sshd[20104]: Failed password for invalid user ubuntu from 198.51.100.44 port 60907 ssh2
+198.51.100.115 - - [15/Dec/2026:08:32:42 +0100] "GET /favicon.ico HTTP/1.1" 404 153 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 08:40:00 srv-db01 df-monitor[905]: WARNING: /var/lib/postgresql usage at 86% (threshold 80%)
+Dec 15 08:21:04 srv-web01 sshd[20108]: Failed password for invalid user admin from 198.51.100.44 port 61468 ssh2
+203.0.113.13 - - [15/Dec/2026:08:24:07 +0100] "GET / HTTP/1.1" 200 33960 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 08:21:08 srv-web01 sshd[20109]: Failed password for invalid user test from 198.51.100.44 port 64131 ssh2
+2026/12/15 08:35:15 [error] 1021#1021: *4500 connect() failed (111: Connection refused) while connecting to upstream, client: 203.0.113.21, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+198.51.100.131 - - [15/Dec/2026:08:51:43 +0100] "GET /static/app.js HTTP/1.1" 200 10654 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+198.51.100.111 - - [15/Dec/2026:08:29:03 +0100] "GET /produits HTTP/1.1" 200 43015 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 08:25:25 srv-web01 systemd[1]: Starting Cleanup of Temporary Directories...
+Dec 15 08:21:30 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.201 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=52 PROTO=TCP SPT=34666 DPT=3389 WINDOW=1024 SYN
+Dec 15 08:15:03 srv-web01 dhclient[612]: bound to 10.0.0.21 -- renewal in 1730 seconds.
+198.51.100.116 - - [15/Dec/2026:08:48:06 +0100] "GET /favicon.ico HTTP/1.1" 404 153 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.35 - - [15/Dec/2026:08:24:34 +0100] "GET /static/app.css HTTP/1.1" 200 45905 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+203.0.113.14 - - [15/Dec/2026:08:45:19 +0100] "GET /static/app.css HTTP/1.1" 200 21264 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 08:02:35 srv-web01 systemd[1]: Finished Daily apt download activities.
+Dec 15 08:20:22 srv-web01 sshd[20101]: Failed password for invalid user admin from 198.51.100.44 port 38726 ssh2
+Dec 15 08:21:21 srv-web01 sshd[20111]: Failed password for invalid user ubuntu from 198.51.100.44 port 48483 ssh2
+Dec 15 08:15:03 srv-web01 dhclient[612]: DHCPACK of 10.0.0.21 from 10.0.0.1
+203.0.113.57 - - [15/Dec/2026:08:34:01 +0100] "GET /produits HTTP/1.1" 200 13264 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+2026/12/15 08:37:05 [error] 1021#1021: *4508 connect() failed (111: Connection refused) while connecting to upstream, client: 198.51.100.101, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+2026/12/15 08:35:58 [error] 1021#1021: *4503 connect() failed (111: Connection refused) while connecting to upstream, client: 203.0.113.28, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+198.51.100.115 - - [15/Dec/2026:08:53:35 +0100] "GET /static/app.css HTTP/1.1" 200 30194 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+198.51.100.126 - - [15/Dec/2026:08:34:34 +0100] "GET /favicon.ico HTTP/1.1" 404 153 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 08:20:48 srv-web01 sshd[20105]: Failed password for postgres from 198.51.100.44 port 32166 ssh2
+Dec 15 08:20:14 srv-web01 sshd[20100]: Failed password for root from 198.51.100.44 port 52937 ssh2
+Dec 15 08:42:15 srv-web01 sshd[20211]: Failed password for jdupont from 10.0.0.15 port 52814 ssh2
+Dec 15 08:21:34 srv-web01 sshd[20113]: Failed password for invalid user user from 198.51.100.44 port 37001 ssh2
+198.51.100.136 - - [15/Dec/2026:08:15:55 +0100] "GET /produits HTTP/1.1" 200 36383 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 08:30:30 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=203.0.113.201 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=52 PROTO=TCP SPT=58976 DPT=3389 WINDOW=1024 SYN
+203.0.113.15 - - [15/Dec/2026:08:42:23 +0100] "GET /blog HTTP/1.1" 200 18110 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+198.51.100.105 - - [15/Dec/2026:08:14:07 +0100] "GET /static/app.js HTTP/1.1" 200 30581 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 08:05:20 srv-web01 sshd[20300]: pam_unix(sshd:session): session opened for user deploy(uid=1002) by (uid=0)
+Dec 15 08:12:39 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.9 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=52 PROTO=TCP SPT=44070 DPT=23 WINDOW=1024 SYN
+Dec 15 08:58:20 srv-web01 sshd[20320]: pam_unix(sshd:session): session opened for user deploy(uid=1002) by (uid=0)
+Dec 15 08:21:00 srv-web01 sshd[20107]: Failed password for root from 198.51.100.44 port 50824 ssh2
+203.0.113.24 - - [15/Dec/2026:08:34:01 +0100] "GET /favicon.ico HTTP/1.1" 404 153 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+198.51.100.117 - - [15/Dec/2026:08:27:10 +0100] "GET /favicon.ico HTTP/1.1" 404 153 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+198.51.100.132 - - [15/Dec/2026:08:37:25 +0100] "GET /blog HTTP/1.1" 200 46277 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+Dec 15 08:15:03 srv-web01 dhclient[612]: DHCPREQUEST for 10.0.0.21 on eth0 to 10.0.0.1 port 67
+198.51.100.101 - - [15/Dec/2026:08:54:56 +0100] "GET /api/products HTTP/1.1" 200 13785 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+203.0.113.35 - - [15/Dec/2026:08:02:19 +0100] "GET /panier HTTP/1.1" 200 3476 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 08:05:01 srv-web01 CRON[19805]: (root) CMD (/usr/local/bin/error-report.sh --summary >/dev/null 2>&1)
+203.0.113.22 - - [15/Dec/2026:08:55:25 +0100] "GET /login HTTP/1.1" 200 45688 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 08:01:16 srv-web01 systemd[1]: Starting Daily apt download activities...
+Dec 15 08:32:20 srv-web01 sshd[20310]: Accepted publickey for deploy from 10.0.0.12 port 55381 ssh2: ED25519 SHA256:Zr3k9QxV1sH7mPq2LwT8uYdN4aCbE6fGhJ0iKoRtUvA
+203.0.113.13 - - [15/Dec/2026:08:54:57 +0100] "GET /favicon.ico HTTP/1.1" 404 153 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+2026/12/15 08:36:16 [error] 1021#1021: *4504 connect() failed (111: Connection refused) while connecting to upstream, client: 198.51.100.123, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+Dec 15 08:10:00 srv-db01 df-monitor[905]: WARNING: /var/lib/postgresql usage at 82% (threshold 80%)
+198.51.100.126 - - [15/Dec/2026:08:08:57 +0100] "GET /blog HTTP/1.1" 200 19562 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+Dec 15 08:10:14 srv-web01 backup.sh[19900]: Sauvegarde terminée : 0 error, 0 warning
+198.51.100.102 - - [15/Dec/2026:08:58:28 +0100] "GET /panier HTTP/1.1" 200 29963 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+Dec 15 08:21:14 srv-web01 sshd[20110]: Failed password for invalid user oracle from 198.51.100.44 port 45777 ssh2
+Dec 15 08:39:14 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.77 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=52 PROTO=TCP SPT=57840 DPT=5900 WINDOW=1024 SYN
+Dec 15 08:00:30 srv-web01 systemd-timesyncd[540]: Contacted time server 91.189.91.157:123 (ntp.ubuntu.com).
+Dec 15 08:48:56 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=192.0.2.77 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=52 PROTO=TCP SPT=33998 DPT=5900 WINDOW=1024 SYN
+203.0.113.26 - - [15/Dec/2026:08:15:19 +0100] "GET /favicon.ico HTTP/1.1" 404 153 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+Dec 15 08:03:06 srv-web01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.9 DST=10.0.0.21 LEN=44 TOS=0x00 TTL=52 PROTO=TCP SPT=53504 DPT=23 WINDOW=1024 SYN
+2026/12/15 08:36:28 [error] 1021#1021: *4505 connect() failed (111: Connection refused) while connecting to upstream, client: 203.0.113.13, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+2026/12/15 08:35:43 [error] 1021#1021: *4502 connect() failed (111: Connection refused) while connecting to upstream, client: 203.0.113.46, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+Dec 15 08:42:29 srv-web01 sshd[20211]: pam_unix(sshd:session): session opened for user jdupont(uid=1001) by (uid=0)
+Dec 15 08:25:42 srv-web01 systemd[1]: Finished Cleanup of Temporary Directories.
+2026/12/15 08:37:22 [error] 1021#1021: *4509 connect() failed (111: Connection refused) while connecting to upstream, client: 198.51.100.120, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+Dec 15 08:32:19 srv-web01 systemd[1]: Started Session 412 of User deploy.
+198.51.100.113 - - [15/Dec/2026:08:08:17 +0100] "GET /login HTTP/1.1" 200 37973 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 08:42:29 srv-web01 sshd[20211]: Accepted password for jdupont from 10.0.0.15 port 52814 ssh2
+Dec 15 08:20:27 srv-web01 sshd[20102]: Failed password for invalid user test from 198.51.100.44 port 59565 ssh2
+198.51.100.135 - - [15/Dec/2026:08:21:23 +0100] "GET /login HTTP/1.1" 200 45715 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.35 - - [15/Dec/2026:08:35:30 +0100] "GET /api/products HTTP/1.1" 200 1438 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+Dec 15 08:58:20 srv-web01 sshd[20320]: Accepted publickey for deploy from 10.0.0.12 port 57879 ssh2: ED25519 SHA256:Zr3k9QxV1sH7mPq2LwT8uYdN4aCbE6fGhJ0iKoRtUvA
+2026/12/15 08:36:41 [error] 1021#1021: *4506 connect() failed (111: Connection refused) while connecting to upstream, client: 203.0.113.56, server: app.exemple.fr, request: "GET /api/orders HTTP/1.1", upstream: "http://127.0.0.1:8080/api/orders", host: "app.exemple.fr"
+203.0.113.10 - - [15/Dec/2026:08:06:17 +0100] "GET /login HTTP/1.1" 200 38564 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+203.0.113.31 - - [15/Dec/2026:08:54:57 +0100] "GET /panier HTTP/1.1" 200 39260 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0"
+Dec 15 08:05:20 srv-web01 sshd[20300]: Accepted publickey for deploy from 10.0.0.12 port 54968 ssh2: ED25519 SHA256:Zr3k9QxV1sH7mPq2LwT8uYdN4aCbE6fGhJ0iKoRtUvA
+Dec 15 08:20:56 srv-web01 sshd[20106]: Failed password for invalid user user from 198.51.100.44 port 37290 ssh2
+Dec 15 08:45:31 srv-web01 systemd-timesyncd[540]: Contacted time server 91.189.91.157:123 (ntp.ubuntu.com).
