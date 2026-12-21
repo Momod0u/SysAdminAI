@@ -1,14 +1,17 @@
-
 """SysAdmin AI : tableau de bord de supervision.
 
-Lancement : streamlit run app.py
+Lancement : streamlit run sysadmin_front/app.py --server.address localhost
 """
+import sys
 from base64 import b64encode
 from html import escape
 from pathlib import Path
 
 import streamlit as st
 import store
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import pont  # charge aussi le .env (MODE_EXECUTION, IPS_PROTEGEES, accès VM)
 
 st.set_page_config(
     page_title="SysAdmin AI",
@@ -38,7 +41,14 @@ WELCOME = "Bonjour ! Je peux vous aider à comprendre les alertes de vos serveur
 
 # ---------- État ----------
 state = st.session_state
-state.alerts = store.load()
+
+# Les incidents sont chargés UNE fois par session (évite de rappeler l'IA à chaque clic).
+if "alerts" not in state:
+    try:
+        state.alerts = pont.charger_incidents()
+    except Exception as erreur:
+        state.alerts = []
+        st.error(f"Impossible de charger les incidents : {type(erreur).__name__}")
 
 state.setdefault("chat_open", False)
 state.setdefault("messages", [
@@ -48,6 +58,7 @@ state.setdefault("filter", FILTERS[0])
 state.setdefault("simulated", [])
 state.setdefault("refused_alerts", [])
 state.setdefault("pending_alert", None)
+state.setdefault("decided", {})  # id -> (statut, message) : une alerte n'est décidée qu'une fois
 state.setdefault("logs_analysed", 142)
 state.setdefault("duplicates_removed", 138)
 
@@ -84,37 +95,46 @@ def send():
 
 
 def validate_execution(alert):
-    """Demande une confirmation avant la simulation."""
+    """Demande une confirmation avant l'exécution."""
     state.pending_alert = alert["id"]
 
 
-def refuse_execution(alert):
-    """Refuse la réparation sans supprimer l'alerte."""
+def _decider(alert, decision):
+    """Appelle le pont (exécuteur + historique). Une alerte n'est décidée qu'une seule fois."""
     state.pending_alert = None
+    if alert["id"] in state.decided:
+        st.toast("Cette alerte a déjà été traitée.", icon="ℹ️")
+        return None
+    try:
+        statut, message = pont.decider(alert, decision)
+    except Exception as erreur:
+        statut, message = "ECHEC", f"erreur interne : {type(erreur).__name__}"
+    state.decided[alert["id"]] = (statut, message)
+    return statut, message
 
+
+def refuse_execution(alert):
+    """Refuse la réparation : l'exécuteur enregistre un refus, aucune commande."""
+    resultat = _decider(alert, "refuser")
+    if resultat is None:
+        return
     if alert["id"] not in state.refused_alerts:
         state.refused_alerts.append(alert["id"])
-
-    st.toast(
-        "Réparation refusée. Aucune commande exécutée.",
-        icon="❌",
-    )
+    st.toast("Réparation refusée. Aucune commande exécutée.", icon="❌")
 
 
 def execute_simulation(alert):
-    """Simulation uniquement : aucune commande réelle n'est exécutée."""
-    if alert["id"] not in state.simulated:
-        state.simulated.append(alert["id"])
-
-    if alert["id"] in state.refused_alerts:
-        state.refused_alerts.remove(alert["id"])
-
-    state.pending_alert = None
-
-    st.toast(
-        "Réparation simulée avec succès !",
-        icon="✅",
-    )
+    """Confirmation reçue : l'exécuteur agit selon MODE_EXECUTION (SIMULATION par défaut)."""
+    resultat = _decider(alert, "valider")
+    if resultat is None:
+        return
+    statut, message = resultat
+    if statut in ("SIMULE", "EXECUTE"):
+        if alert["id"] not in state.simulated:
+            state.simulated.append(alert["id"])
+        st.toast(message, icon="✅")
+    else:
+        st.toast(f"{statut} : {message}", icon="⚠️")
 
 
 def cancel_execution():
