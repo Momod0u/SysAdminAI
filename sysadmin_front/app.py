@@ -525,7 +525,9 @@ def alert_card(alert):
                 elif state.pending_alert == alert["id"]:
                     st.warning(
                         "Confirmez l'exécution ou annulez. "
-                        "Seule une simulation est disponible actuellement."
+                        + ("ATTENTION : mode RÉEL, la commande sera exécutée sur le serveur."
+                           if pont.mode_reel() else
+                           "Mode simulation : aucune commande ne sera exécutée.")
                     )
 
                     confirm_col, cancel_col = st.columns(2)

@@ -67,3 +67,7 @@ def decider(alerte, decision):
     resultat = executer(alerte["incident"], decision)
     enregistrer(resultat)
     return resultat["statut"], resultat.get("message", "")
+
+def mode_reel():
+    """Vrai si .env contient MODE_EXECUTION=REEL (pour l'affichage)."""
+    return os.getenv("MODE_EXECUTION", "SIMULATION").strip().upper() == "REEL"
