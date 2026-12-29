@@ -12,6 +12,7 @@ import store
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import pont  # charge aussi le .env (MODE_EXECUTION, IPS_PROTEGEES, accès VM)
+import agent  # lecture seule : il ne peut rien exécuter
 
 st.set_page_config(
     page_title="SysAdmin AI",
@@ -69,13 +70,20 @@ def toggle_chat():
 
 
 def reply(question):
+    # les derniers échanges, sans le message d'accueil
+    historique = state.messages[1:][-6:]
+    try:
+        reponse, _ = agent.repondre(question, historique)
+    except Exception as erreur:
+        reponse = f"{UNAVAILABLE} ({type(erreur).__name__})"
+
     state.messages.append({
         "role": "user",
         "content": question,
     })
     state.messages.append({
         "role": "assistant",
-        "content": UNAVAILABLE,
+        "content": reponse or UNAVAILABLE,
     })
 
 
