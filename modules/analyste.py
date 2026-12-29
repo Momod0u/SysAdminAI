@@ -79,11 +79,17 @@ def construire_recommandation(incident, gravite):
     return "Aucune action nécessaire. Surveiller si cela se répète."
 
 
+def _cause_indiquee(incident):
+    """Nginx : une cause n'est avancée que si les données la contiennent (aujourd'hui : manque de mémoire)."""
+    return bool(incident.get("cause_memoire")) if _est_nginx(incident) else True
+
+
 def _hypothese_secours(incident, gravite):
     if _est_nginx(incident):
         if incident.get("cause_memoire"):
             return "Nginx a probablement été arrêté par le système faute de mémoire disponible."
-        return "Nginx s'est arrêté de façon inattendue ; la cause est à vérifier dans les journaux."
+        return (f"Nginx s'est arrêté à {incident['debut'][11:19]}. Les journaux analysés "
+                "n'en indiquent pas la cause : à vérifier avec journalctl -u nginx.")
     if incident["connexion_reussie_apres"] and gravite == "FAIBLE":
         return "Probablement une faute de frappe : quelques échecs suivis d'une connexion réussie."
     if incident["connexion_reussie_apres"]:
@@ -121,6 +127,7 @@ def _hypothese_modele(incident, faits, gravite):
                     "Écris en français, en 2 phrases courtes maximum, la cause probable, avec prudence "
                     "(« probablement »). Ne propose aucune commande. N'invente aucun fait. "
                     "La gravité est déjà décidée, ne la remets pas en cause. "
+                    "N'avance une cause que si elle figure dans les faits ; sinon dis qu'elle n'est pas indiquée. "
                     "Si elle est FAIBLE, ne parle pas d'attaque : parle d'une erreur probable.")},
                 {"role": "user", "content": json.dumps(donnees, ensure_ascii=False)},
             ],
@@ -139,10 +146,13 @@ def analyser_incident(incident):
     resultat = dict(incident)
     gravite = calculer_gravite(incident)
     faits = construire_faits(incident)
-    try:
-        hypothese, source = _hypothese_modele(incident, faits, gravite), "groq"
-    except Exception:
+    if not _cause_indiquee(incident):  # aucune cause dans les données : le modèle n'est pas appelé
         hypothese, source = _hypothese_secours(incident, gravite), "secours"
+    else:
+        try:
+            hypothese, source = _hypothese_modele(incident, faits, gravite), "groq"
+        except Exception:
+            hypothese, source = _hypothese_secours(incident, gravite), "secours"
     resultat.update(gravite=gravite, faits=faits, hypothese=hypothese,
                     recommandation=construire_recommandation(incident, gravite),
                     explication_source=source)
