@@ -46,8 +46,10 @@ state = st.session_state
 if "alerts" not in state:
     try:
         state.alerts = pont.charger_incidents()
+        state.logs_analysed = pont.nb_lignes
     except Exception as erreur:
         state.alerts = []
+        state.logs_analysed = 0
         st.error(f"Impossible de charger les incidents : {type(erreur).__name__}")
 
 state.setdefault("chat_open", False)
@@ -59,8 +61,6 @@ state.setdefault("simulated", [])
 state.setdefault("refused_alerts", [])
 state.setdefault("pending_alert", None)
 state.setdefault("decided", {})  # id -> (statut, message) : une alerte n'est décidée qu'une fois
-state.setdefault("logs_analysed", 142)
-state.setdefault("duplicates_removed", 138)
 
 
 # ---------- Actions ----------
@@ -441,7 +441,6 @@ def kpis():
         ("À vérifier", len(alerts) - urgent, "#d99a00"),
         ("Serveurs touchés", len({a["server"] for a in alerts}), "#12a46f"),
         ("Logs analysés", state.logs_analysed, "#3b82f6"),
-        ("Doublons éliminés", state.duplicates_removed, "#8b93a7"),
     ]
 
     cards = "".join(
