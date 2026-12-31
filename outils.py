@@ -8,6 +8,7 @@ from pathlib import Path
 import requests
 
 from incidents import lister_incidents
+from reseau.diagnostic import diagnostic_reseau
 
 
 def heure_dakar():
@@ -43,6 +44,9 @@ def chercher_dans_documents(mots):
 
 # Ce que le modèle « voit » de chaque outil
 DESCRIPTIONS = [
+    {"type": "function", "function": {"name": "diagnostic_reseau",
+                                      "description": "Mesure le réseau (interfaces, passerelle, WAN, DNS, erreurs et pertes de paquets). À utiliser pour toute question sur le réseau.",
+                                      "parameters": {"type": "object", "properties": {}}}},
     {"type": "function", "function": {"name": "lister_incidents",
                                       "description": "Liste les incidents du serveur (attaques SSH, Nginx arrêté), leur gravité et l'action proposée.",
                                       "parameters": {"type": "object", "properties": {}}}},
@@ -55,5 +59,6 @@ DESCRIPTIONS = [
                                       "parameters": {"type": "object", "properties": {"mots": {"type": "string", "description": "Les mots à chercher"}},
                                                      "required": ["mots"]}}},
 ]
-FONCTIONS = {"lister_incidents": lister_incidents, "heure_dakar": heure_dakar,
+FONCTIONS = {"diagnostic_reseau": diagnostic_reseau,
+             "lister_incidents": lister_incidents, "heure_dakar": heure_dakar,
              "wikipedia": wikipedia, "chercher_dans_documents": chercher_dans_documents}
