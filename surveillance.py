@@ -17,14 +17,19 @@ sys.path.insert(0, str(RACINE / "modules"))
 from analyste import analyser_incident, calculer_gravite
 from operateur import proposer_action
 from sentinelle import analyser
-import reseau_perf
+import importlib
 
 INTERVALLE = 10  # secondes entre deux vérifications
 ALERTES = Path(os.getenv("STATE_DIRECTORY", ".")) / "alertes.jsonl"
 
 # Modules réseau : chacun a une fonction diagnostiquer() qui renvoie une liste d'alertes.
 # Ajouter ici reseau_dns, reseau_ip, reseau_services quand ils sont prêts.
-MODULES_RESEAU = [reseau_perf]
+MODULES_RESEAU = []
+for _nom in ("reseau_perf", "reseau_dns"):
+    try:
+        MODULES_RESEAU.append(importlib.import_module(_nom))
+    except Exception as _e:  # un module absent ou cassé ne doit pas empêcher la surveillance de démarrer
+        print(f"Module {_nom} indisponible : {type(_e).__name__} {_e}", flush=True)
 
 SOURCES = [
     # échecs et réussites SSH des 15 dernières minutes
@@ -71,8 +76,9 @@ def _vers_alerte(a):
         "id": f"NET-{a['type']}-{maintenant:%H%M%S}",
         "type": a["type"], "gravite": a["gravite"], "source_ip": "localhost",
         "hypothese": a["cause"], "faits": [a["preuve"]],
-        "recommandation": a.get("conseil", ""),
-        "commande_proposee": (a.get("commandes") or [None])[0],
+        "recommandation": a.get("conseil") or (f"Après réparation, vérification : {a['verification']}"
+                                               if a.get("verification") else ""),
+        "commande_proposee": " puis ".join(a.get("commandes") or []) or None,
         "commandes": a.get("commandes", []), "verification": a.get("verification"),
         "explication_source": "regles",
         "detecte_le": maintenant.isoformat(timespec="seconds"),

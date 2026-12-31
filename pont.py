@@ -42,6 +42,7 @@ TITRES_RESEAU = {
     "pertes_paquets": "Pertes de paquets vers Internet",
     "cpu_eleve": "Processeur très sollicité",
     "ram_elevee": "Mémoire presque pleine",
+    "dns_en_panne": "Résolution DNS en panne",
 }
 
 # nombre de lignes lues au dernier chargement, affiché dans l'interface
@@ -129,7 +130,7 @@ def _lire_alertes_reseau(depuis_vm):
         if _minutes_depuis(a.get("detecte_le"), True) > FRAICHEUR_MINUTES:
             continue
         recentes[a["type"]] = a
-    return [_incident_reseau(a) for a in recentes.values()]
+    return [proposer_action(_incident_reseau(a)) for a in recentes.values()]  # l'Opérateur décide s'il y a une action
 
 
 def charger_incidents(fichier=None):
