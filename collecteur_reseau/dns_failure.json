@@ -1,0 +1,10 @@
+{
+    "dns": {
+        "success": false,
+        "domain": "google.com",
+        "error": "Temporary failure in name resolution"
+    },
+    "diagnosis": [
+        "Échec de résolution DNS."
+    ]
+}

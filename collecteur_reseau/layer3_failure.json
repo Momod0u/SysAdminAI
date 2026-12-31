@@ -1,0 +1,22 @@
+{
+    "layer3": {
+        "interfaces": {
+            "eth0": {
+                "state": "DOWN",
+                "ipv4": []
+            }
+        },
+        "active_interfaces": [],
+        "default_gateway": null,
+        "wan_test": {
+            "target": "1.1.1.1",
+            "success": false,
+            "output": "Network is unreachable"
+        }
+    },
+    "diagnosis": [
+        "Aucune interface réseau active avec IPv4.",
+        "Passerelle par défaut absente.",
+        "Connexion WAN inaccessible par adresse IP."
+    ]
+}
