@@ -22,3 +22,4 @@ audit/
 historique.db
 
 !tests/*.log
+remediations.jsonl
