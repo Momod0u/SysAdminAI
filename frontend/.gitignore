@@ -1,0 +1,57 @@
+# Dépendances
+node_modules/
+frontend/node_modules/
+.pnp
+.pnp.js
+
+# Builds de production
+dist/
+frontend/dist/
+dist-ssr/
+build/
+out/
+.next/
+
+# Cache Vite, ESLint/Oxlint et TypeScript
+.vite/
+frontend/.vite/
+.tmp/
+frontend/.tmp/
+.eslintcache
+.cache/
+.parcel-cache/
+*.tsbuildinfo
+
+# Variables d'environnement
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.exemple
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Tests et couverture
+coverage/
+
+# Éditeurs / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Fichiers système
+.DS_Store
+Thumbs.db
