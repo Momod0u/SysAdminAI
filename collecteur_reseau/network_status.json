@@ -1,0 +1,44 @@
+{
+    "timestamp": "2026-12-31T10:00:00+00:00",
+    "host": {
+        "hostname": "ubuntu-server",
+        "system": "Linux",
+        "platform": "Linux-6.8.0"
+    },
+    "layer3": {
+        "interfaces": {
+            "eth0": {
+                "state": "UP",
+                "ipv4": ["192.168.1.20"],
+                "speed_mbps": 1000,
+                "mtu": 1500
+            }
+        },
+        "active_interfaces": ["eth0"],
+        "default_gateway": "192.168.1.1",
+        "wan_test": {
+            "target": "1.1.1.1",
+            "success": true,
+            "output": "4 packets transmitted, 4 received"
+        }
+    },
+    "dns": {
+        "success": true,
+        "domain": "google.com",
+        "resolved_ip": "142.250.0.0",
+        "response_time_ms": 12.5
+    },
+    "performance": {
+        "bytes_sent": 150000,
+        "bytes_received": 850000,
+        "packets_sent": 1200,
+        "packets_received": 1800,
+        "errors_in": 0,
+        "errors_out": 0,
+        "drops_in": 0,
+        "drops_out": 0
+    },
+    "diagnosis": [
+        "Fonctionnement réseau normal."
+    ]
+}

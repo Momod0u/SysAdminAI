@@ -1,0 +1,16 @@
+{
+    "performance": {
+        "bytes_sent": 50000000,
+        "bytes_received": 100000000,
+        "packets_sent": 50000,
+        "packets_received": 48000,
+        "errors_in": 150,
+        "errors_out": 200,
+        "drops_in": 300,
+        "drops_out": 250
+    },
+    "diagnosis": [
+        "Erreurs réseau détectées.",
+        "Pertes de paquets détectées."
+    ]
+}
