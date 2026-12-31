@@ -12,6 +12,7 @@ import store
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import pont  # charge aussi le .env (MODE_EXECUTION, IPS_PROTEGEES, accès VM)
+import agent  # lecture seule : il ne peut rien exécuter
 
 st.set_page_config(
     page_title="SysAdmin AI",
@@ -46,8 +47,10 @@ state = st.session_state
 if "alerts" not in state:
     try:
         state.alerts = pont.charger_incidents()
+        state.logs_analysed = pont.nb_lignes
     except Exception as erreur:
         state.alerts = []
+        state.logs_analysed = 0
         st.error(f"Impossible de charger les incidents : {type(erreur).__name__}")
 
 state.setdefault("chat_open", False)
@@ -59,8 +62,6 @@ state.setdefault("simulated", [])
 state.setdefault("refused_alerts", [])
 state.setdefault("pending_alert", None)
 state.setdefault("decided", {})  # id -> (statut, message) : une alerte n'est décidée qu'une fois
-state.setdefault("logs_analysed", 142)
-state.setdefault("duplicates_removed", 138)
 
 
 # ---------- Actions ----------
@@ -69,13 +70,20 @@ def toggle_chat():
 
 
 def reply(question):
+    # les derniers échanges, sans le message d'accueil
+    historique = state.messages[1:][-6:]
+    try:
+        reponse, _ = agent.repondre(question, historique)
+    except Exception as erreur:
+        reponse = f"{UNAVAILABLE} ({type(erreur).__name__})"
+
     state.messages.append({
         "role": "user",
         "content": question,
     })
     state.messages.append({
         "role": "assistant",
-        "content": UNAVAILABLE,
+        "content": reponse or UNAVAILABLE,
     })
 
 
@@ -441,7 +449,6 @@ def kpis():
         ("À vérifier", len(alerts) - urgent, "#d99a00"),
         ("Serveurs touchés", len({a["server"] for a in alerts}), "#12a46f"),
         ("Logs analysés", state.logs_analysed, "#3b82f6"),
-        ("Doublons éliminés", state.duplicates_removed, "#8b93a7"),
     ]
 
     cards = "".join(
@@ -505,7 +512,11 @@ def alert_card(alert):
         )
 
         # Détails et recommandation
-        with st.expander("💡 Détails et recommandation"):
+        decide = state.decided.get(alert["id"])
+        with st.expander(
+            "💡 Détails et recommandation",
+            expanded=(state.pending_alert == alert["id"] or decide is not None),
+        ):
             st.write(alert["details"])
             st.info(alert["action"])
 
@@ -514,7 +525,14 @@ def alert_card(alert):
                 st.code(alert["command"], language="bash")
 
                 if alert["id"] in state.simulated:
-                    st.success("Réparation simulée.")
+                    statut, message = decide if decide else ("SIMULE", "")
+                    if statut == "EXECUTE":
+                        st.success(f"Réparation exécutée et vérifiée. {message}")
+                    else:
+                        st.success(f"Réparation simulée. {message}")
+
+                elif decide is not None and decide[0] == "ECHEC":
+                    st.error(f"Échec : {decide[1]}")
 
                 elif alert["id"] in state.refused_alerts:
                     st.warning(
@@ -549,10 +567,7 @@ def alert_card(alert):
                     )
 
                 else:
-                    st.caption(
-                        "L'exécution réelle sera connectée "
-                        "au module Opérateur de Momod."
-                    )
+                    st.caption("En attente de votre décision : Exécuter ou Refuser.")
 
 
 def alert_list():
@@ -633,7 +648,7 @@ with st.container(key="fab"):
         "🤖",
         key="open_chat",
         on_click=toggle_chat,
-        help="Ouvrir l'assistant",
+        help="Fermer" if False else "Ouvrir l'assistant",
     )
 
 if state.chat_open:

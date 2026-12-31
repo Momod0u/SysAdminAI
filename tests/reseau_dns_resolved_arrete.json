@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-31T13:00:00Z",
+  "host": "srv-sysadmin",
+  "layer3": {
+    "interface": "ens33", "link_up": true, "has_carrier": true,
+    "ipv4": "192.168.1.50/24", "default_gateway": "192.168.1.1",
+    "gateway_reachable": true, "wan_ip_reachable": true,
+    "ip_conflict": false, "tailscale_ip": "100.x.y.z"
+  },
+  "dns": {
+    "systemd_resolved_active": false, "resolv_conf_valid": true,
+    "nameservers": ["127.0.0.53"], "resolution_ok": false,
+    "latency_ms": null, "direct_dns_ok": true, "failed_domain": "google.com"
+  },
+  "performance": {
+    "gateway_latency_ms": 1.2, "gateway_packet_loss_pct": 0.0,
+    "wan_latency_ms": 48.0, "wan_packet_loss_pct": 0.0,
+    "tailscale_latency_ms": 35.4, "tx_mbps": 0.2, "rx_mbps": 0.3,
+    "bandwidth_saturated": false, "top_network_process": null,
+    "rx_dropped_delta": 0, "tx_dropped_delta": 0,
+    "mtu_check_lan_ok": true, "mtu_check_tailscale_ok": true
+  },
+  "diagnosis": {
+    "module": "DNS", "root_cause": "RESOLVED_DOWN",
+    "severity": "CRITICAL", "auto_fix_eligible": true, "groq_available": false
+  }
+}
