@@ -3,6 +3,7 @@
 charger_incidents() : lit le log (fichier ou VM), renvoie des alertes au format de l'interface.
 decider(alerte, decision) : appelle l'exécuteur, enregistre dans l'historique.
 """
+import json
 import os
 import sys
 from datetime import datetime, timezone
@@ -31,6 +32,17 @@ COMMANDES_JOURNAL = [
     JOURNAL + "-t sshd -t sshd-session --since -15min",
     JOURNAL + "-u nginx -b -n 200",
 ]
+
+# Alertes réseau écrites par surveillance.py (lecture seule, commande fixe, 50 dernières lignes).
+FICHIER_ALERTES_VM = "/var/lib/sysadmin-ai/alertes.jsonl"
+COMMANDE_ALERTES = f"tail -n 50 {FICHIER_ALERTES_VM}"
+FRAICHEUR_MINUTES = 15  # une alerte plus ancienne n'est plus affichée comme active
+TITRES_RESEAU = {
+    "latence_elevee": "Latence réseau élevée",
+    "pertes_paquets": "Pertes de paquets vers Internet",
+    "cpu_eleve": "Processeur très sollicité",
+    "ram_elevee": "Mémoire presque pleine",
+}
 
 # nombre de lignes lues au dernier chargement, affiché dans l'interface
 nb_lignes = 0
@@ -62,7 +74,9 @@ def _minutes_depuis(fin, en_utc):
 
 def _vers_alerte(incident, en_utc=False):
     """Convertit un incident (nos modules) en alerte (format de l'interface)."""
-    if incident["type"] == "nginx_arrete":
+    if incident["type"] in TITRES_RESEAU:
+        titre = TITRES_RESEAU[incident["type"]]
+    elif incident["type"] == "nginx_arrete":
         titre = "Service Web Nginx arrêté"
     else:
         titre = f"Attaque brute-force SSH depuis {incident['source_ip']}"
@@ -70,7 +84,7 @@ def _vers_alerte(incident, en_utc=False):
         "id": incident["id"],
         "title": titre,
         "priority": PRIORITES.get(incident["gravite"], "P5"),
-        "server": incident["source_ip"] if incident["type"] != "nginx_arrete" else "srv-sysadmin",
+        "server": "srv-sysadmin" if incident["type"] in ("nginx_arrete", *TITRES_RESEAU) else incident["source_ip"],
         "minutes": _minutes_depuis(incident.get("fin"), en_utc),
         "description": " ; ".join(incident.get("faits", [])),
         "details": incident.get("hypothese", ""),
@@ -78,6 +92,44 @@ def _vers_alerte(incident, en_utc=False):
         "command": incident.get("commande_proposee", "") if incident["statut"] == "EN_ATTENTE_VALIDATION" else "",
         "incident": incident,
     }
+
+
+def _incident_reseau(a):
+    """Alerte réseau lue dans alertes.jsonl -> incident (sans action : conseils seulement)."""
+    return {"id": a.get("id") or f"NET-{a['type']}", "type": a["type"],
+            "gravite": a.get("gravite", "MOYEN"), "source_ip": "localhost",
+            "faits": a.get("faits") or [], "hypothese": a.get("hypothese", ""),
+            "recommandation": a.get("recommandation", ""), "commande_proposee": "",
+            "action": None, "parametres": {}, "statut": "AUCUNE_ACTION", "fin": a.get("detecte_le")}
+
+
+def _lire_alertes_reseau(depuis_vm):
+    """Alertes réseau récentes (la plus récente de chaque type). Ne plante jamais : [] au moindre souci."""
+    try:
+        if depuis_vm:
+            code, sortie, _ = lancer_sur_vm(COMMANDE_ALERTES)
+            if code != 0:
+                return []
+            lignes = sortie.splitlines()
+        else:
+            chemin = Path(os.getenv("FICHIER_ALERTES", ""))  # facultatif : test sans la VM
+            if not chemin.is_file():
+                return []
+            lignes = chemin.read_text(encoding="utf-8", errors="replace").splitlines()
+    except Exception:
+        return []
+    recentes = {}
+    for ligne in lignes:
+        try:
+            a = json.loads(ligne)
+        except ValueError:
+            continue
+        if not isinstance(a, dict) or a.get("type") not in TITRES_RESEAU:
+            continue
+        if _minutes_depuis(a.get("detecte_le"), True) > FRAICHEUR_MINUTES:
+            continue
+        recentes[a["type"]] = a
+    return [_incident_reseau(a) for a in recentes.values()]
 
 
 def charger_incidents(fichier=None):
@@ -93,7 +145,9 @@ def charger_incidents(fichier=None):
             chemin = RACINE / chemin
         lignes = chemin.read_text(encoding="utf-8", errors="replace").splitlines()
     nb_lignes = len(lignes)
-    return [_vers_alerte(proposer_action(analyser_incident(i)), depuis_vm) for i in analyser(lignes)]
+    alertes = [_vers_alerte(proposer_action(analyser_incident(i)), depuis_vm) for i in analyser(lignes)]
+    alertes += [_vers_alerte(i, True) for i in _lire_alertes_reseau(depuis_vm)]
+    return alertes
 
 
 def decider(alerte, decision):
