@@ -1,19 +1,20 @@
 """L'Exécuteur : n'agit qu'après validation humaine.
 
 Mode SIMULATION par défaut. Mode REEL seulement si .env contient MODE_EXECUTION=REEL.
-En mode REEL, seul restart_nginx est exécuté ; block_ip reste simulé pour l'instant.
+En mode REEL, seuls restart_nginx et reparer_dns sont exécutés ; block_ip reste simulé pour l'instant.
 
 Test :
     python executeur.py tests/scenario3_nginx_arrete.log
 """
 import os
 import sys
+import time
 from pathlib import Path
 
 import paramiko
 
 from historique import enregistrer
-from modules.operateur import ACTIONS_AUTORISEES, _ip_bloquable
+from modules.operateur import ACTIONS_AUTORISEES, COMMANDES_DNS, _ip_bloquable
 
 
 def mode_reel():
@@ -51,12 +52,48 @@ def verifier_nginx():
     return True, "service actif et site répond 200"
 
 
+def verifier_dns(tentatives=6, pause=3):
+    """Après réparation : ubuntu.com se résout-il ? On réessaie, le réseau met quelques secondes à revenir."""
+    for i in range(tentatives):
+        try:
+            code, sortie, _ = lancer_sur_vm("getent hosts ubuntu.com")
+            if code == 0 and sortie:
+                return True, "ubuntu.com se résout à nouveau"
+        except Exception:
+            pass  # la connexion peut être coupée un instant pendant la reconfiguration
+        if i < tentatives - 1:
+            time.sleep(pause)
+    return False, "ubuntu.com ne se résout toujours pas"
+
+
+def _reparer_dns(resultat, commande):
+    """Lance les commandes fixes dans l'ordre, puis vérifie. S'arrête à la première commande refusée."""
+    for i, cmd in enumerate(COMMANDES_DNS):
+        try:
+            code, sortie, erreur = lancer_sur_vm(cmd)
+        except Exception:
+            if i == 0:
+                raise  # VM injoignable dès le départ
+            continue  # connexion coupée pendant networkctl : on vérifie ensuite avec une nouvelle connexion
+        if code != 0:
+            resultat.update(statut="ECHEC", message=f"commande refusée (code {code}) : {erreur or sortie}")
+            return resultat
+    ok, detail = verifier_dns()
+    resultat.update(statut="EXECUTE" if ok else "ECHEC", message=f"[REEL] {commande} : {detail}")
+    return resultat
+
+
+ACTIONS_REELLES = {"restart_nginx", "reparer_dns"}  # les seules exécutées pour de vrai en mode REEL
+
+
 def construire_commande(action, parametres):
     """La commande est construite ICI, jamais reprise d'un texte reçu."""
     if action not in ACTIONS_AUTORISEES:
         raise ValueError("action non autorisée")
     if action == "restart_nginx":
         return "sudo systemctl restart nginx"
+    if action == "reparer_dns":
+        return " puis ".join(COMMANDES_DNS)
     ip, raison = _ip_bloquable(parametres.get("ip", ""))
     if not ip:
         raise ValueError(raison)
@@ -77,10 +114,12 @@ def executer(incident, decision):
     except ValueError as erreur:
         resultat.update(statut="ECHEC", message=str(erreur))
         return resultat
-    if not mode_reel() or incident.get("action") != "restart_nginx":
+    if not mode_reel() or incident.get("action") not in ACTIONS_REELLES:
         resultat.update(statut="SIMULE", message=f"[SIMULATION] {commande}")
         return resultat
     try:
+        if incident.get("action") == "reparer_dns":
+            return _reparer_dns(resultat, commande)
         code, sortie, erreur = lancer_sur_vm(commande)
         if code != 0:
             resultat.update(statut="ECHEC", message=f"commande refusée (code {code}) : {erreur or sortie}")

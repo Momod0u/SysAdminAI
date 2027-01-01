@@ -6,7 +6,13 @@ Test : python modules/operateur.py tests/scenario2_force_brute_ssh_rdp.log
 import ipaddress
 import os
 
-ACTIONS_AUTORISEES = {"block_ip", "restart_nginx"}  # la seule liste blanche du projet
+ACTIONS_AUTORISEES = {"block_ip", "restart_nginx", "reparer_dns"}  # la seule liste blanche du projet
+
+# Réparation DNS : commandes FIXES (l'interface réseau ne vient jamais d'un texte reçu).
+# Elles doivent correspondre exactement aux lignes du fichier sudoers de la VM.
+CARTE_RESEAU = "ens33"
+COMMANDES_DNS = [f"sudo -n resolvectl revert {CARTE_RESEAU}",
+                 f"sudo -n networkctl reconfigure {CARTE_RESEAU}"]
 
 # Adresses qu'on ne bloque jamais : la machine elle-même et le réseau Tailscale (celui qui nous pilote)
 RESEAUX_PROTEGES = [ipaddress.ip_network("127.0.0.0/8"), ipaddress.ip_network("100.64.0.0/10")]
@@ -41,6 +47,8 @@ def _commande_affichee(action, parametres):
         return f"sudo ufw deny from {parametres['ip']}"
     if action == "restart_nginx":
         return "sudo systemctl restart nginx"
+    if action == "reparer_dns":
+        return "\n".join(COMMANDES_DNS)
     return ""
 
 
@@ -59,6 +67,8 @@ def proposer_action(incident):
             raison = "gravité faible : aucune action"
     elif incident.get("type") == "nginx_arrete":
         action = "restart_nginx"
+    elif incident.get("type") == "dns_en_panne":
+        action = "reparer_dns"
     else:
         raison = "type d'incident inconnu"
 
@@ -73,21 +83,3 @@ def proposer_action(incident):
         raison_aucune_action=raison if not action else "",
     )
     return resultat
-
-
-if __name__ == "__main__":
-    import sys
-    from pathlib import Path
-
-    from dotenv import load_dotenv
-    from analyste import analyser_incident
-    from sentinelle import analyser
-
-    load_dotenv()
-    if len(sys.argv) != 2:
-        sys.exit("Usage : python modules/operateur.py fichier.log")
-    lignes = Path(sys.argv[1]).read_text(encoding="utf-8", errors="replace").splitlines()
-    for inc in analyser(lignes):
-        r = proposer_action(analyser_incident(inc))
-        print(f"{r['id']}  {r['source_ip']:<16} {r['gravite']:<9} action : {r['action']}  "
-              f"statut : {r['statut']}  {r['commande_proposee'] or r['raison_aucune_action']}")

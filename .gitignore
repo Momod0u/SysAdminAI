@@ -20,5 +20,9 @@ audit/
 *.log
 !data/sample_logs.txt
 historique.db
+.email_alerts_sent.json
+credentials.json
+gmail_token.json
 
 !tests/*.log
+remediations.jsonl

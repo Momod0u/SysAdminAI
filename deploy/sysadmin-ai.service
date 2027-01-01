@@ -1,0 +1,16 @@
+[Unit]
+Description=SysAdmin AI - surveillance du serveur
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=agent
+WorkingDirectory=/opt/sysadmin-ai
+EnvironmentFile=-/etc/sysadmin-ai.env
+ExecStart=/usr/bin/python3 /opt/sysadmin-ai/surveillance.py
+StateDirectory=sysadmin-ai
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -7,6 +7,7 @@ from pathlib import Path
 
 import requests
 
+from email_alerts import notify_p1
 from incidents import lister_incidents
 
 
@@ -41,6 +42,19 @@ def chercher_dans_documents(mots):
     return "\n---\n".join(f"[{nom}] {texte}" for _, nom, texte in trouves[:3]) or "Rien trouvé dans les documents."
 
 
+def envoyer_alerte_p1(alerte_json):
+    """Outil agent : envoie une alerte P1 aux administrateurs."""
+    import json
+
+    alerte = json.loads(alerte_json)
+    if not isinstance(alerte, dict):
+        raise ValueError("alerte_json doit contenir un objet JSON.")
+    if alerte.get("priority") != "P1":
+        return "Aucun email envoyé : l'alerte n'est pas P1."
+    envoyees = notify_p1([alerte])
+    return "Email P1 envoyé." if envoyees else "Email P1 déjà envoyé."
+
+
 # Ce que le modèle « voit » de chaque outil
 DESCRIPTIONS = [
     {"type": "function", "function": {"name": "lister_incidents",
@@ -54,6 +68,13 @@ DESCRIPTIONS = [
     {"type": "function", "function": {"name": "chercher_dans_documents", "description": "Cherche dans les documents (règlement, FAQ, procédures).",
                                       "parameters": {"type": "object", "properties": {"mots": {"type": "string", "description": "Les mots à chercher"}},
                                                      "required": ["mots"]}}},
+    {"type": "function", "function": {"name": "envoyer_alerte_p1",
+                                      "description": "Envoie une alerte P1 par email aux trois administrateurs.",
+                                      "parameters": {"type": "object",
+                                                     "properties": {"alerte_json": {"type": "string",
+                                                                                    "description": "Alerte P1 complète sous forme JSON."}},
+                                                     "required": ["alerte_json"]}}},
 ]
 FONCTIONS = {"lister_incidents": lister_incidents, "heure_dakar": heure_dakar,
-             "wikipedia": wikipedia, "chercher_dans_documents": chercher_dans_documents}
+             "wikipedia": wikipedia, "chercher_dans_documents": chercher_dans_documents,
+             "envoyer_alerte_p1": envoyer_alerte_p1}
